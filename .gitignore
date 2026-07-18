@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+.DS_Store
+node_modules/
+npm-debug.log*
+tmp/
+
+# 本地模型设置可能包含 API Key。
+data/settings.json
+
+# 默认忽略运行时项目，只保留公开演示项目。
+data/projects/*
+!data/projects/agent-memory/
+!data/projects/agent-memory/**

@@ -1,0 +1,97 @@
+[
+  {
+    "from": "memory-foundations",
+    "to": "memory-dimensions",
+    "type": "prerequisite"
+  },
+  {
+    "from": "memory-foundations",
+    "to": "mann-basics",
+    "type": "prerequisite"
+  },
+  {
+    "from": "mann-basics",
+    "to": "working-memory",
+    "type": "prerequisite"
+  },
+  {
+    "from": "working-memory",
+    "to": "long-term-memory-rag",
+    "type": "prerequisite"
+  },
+  {
+    "from": "memory-dimensions",
+    "to": "memory-taxonomy",
+    "type": "prerequisite"
+  },
+  {
+    "from": "long-term-memory-rag",
+    "to": "memory-taxonomy",
+    "type": "prerequisite"
+  },
+  {
+    "from": "mann-basics",
+    "to": "paper-evolution",
+    "type": "prerequisite"
+  },
+  {
+    "from": "working-memory",
+    "to": "paper-evolution",
+    "type": "prerequisite"
+  },
+  {
+    "from": "long-term-memory-rag",
+    "to": "paper-evolution",
+    "type": "prerequisite"
+  },
+  {
+    "from": "mann-basics",
+    "to": "reproduce-manntm",
+    "type": "prerequisite"
+  },
+  {
+    "from": "paper-evolution",
+    "to": "reproduce-manntm",
+    "type": "prerequisite"
+  },
+  {
+    "from": "reproduce-manntm",
+    "to": "modern-memory-practice",
+    "type": "prerequisite"
+  },
+  {
+    "from": "long-term-memory-rag",
+    "to": "modern-memory-practice",
+    "type": "prerequisite"
+  },
+  {
+    "from": "memory-taxonomy",
+    "to": "synthesis-and-outlook",
+    "type": "prerequisite"
+  },
+  {
+    "from": "paper-evolution",
+    "to": "synthesis-and-outlook",
+    "type": "prerequisite"
+  },
+  {
+    "from": "reproduce-manntm",
+    "to": "synthesis-and-outlook",
+    "type": "prerequisite"
+  },
+  {
+    "from": "memory-foundations",
+    "to": "memory-dimensions",
+    "type": "includes"
+  },
+  {
+    "from": "paper-evolution",
+    "to": "synthesis-and-outlook",
+    "type": "extends"
+  },
+  {
+    "from": "working-memory",
+    "to": "long-term-memory-rag",
+    "type": "contrasts"
+  }
+]

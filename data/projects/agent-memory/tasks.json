@@ -1,0 +1,137 @@
+[
+  {
+    "id": "task-memory-foundations",
+    "topic_id": "memory-foundations",
+    "topic": "memory-foundations",
+    "title": "阅读认知记忆类型资料并绘制概念映射图",
+    "action": "read",
+    "deliverable": "记忆概念映射图",
+    "priority": "high",
+    "depends_on": [],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  },
+  {
+    "id": "task-memory-dimensions",
+    "topic_id": "memory-dimensions",
+    "topic": "memory-dimensions",
+    "title": "比较不同维度框架并整理分析表格",
+    "action": "compare",
+    "deliverable": "记忆维度分析表格",
+    "priority": "high",
+    "depends_on": [
+      "task-memory-foundations"
+    ],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  },
+  {
+    "id": "task-mann-basics",
+    "topic_id": "mann-basics",
+    "topic": "mann-basics",
+    "title": "学习NTM/DNC论文并绘制机制图解",
+    "action": "read",
+    "deliverable": "NTM/DNC机制图解与伪代码",
+    "priority": "high",
+    "depends_on": [
+      "task-memory-foundations"
+    ],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  },
+  {
+    "id": "task-working-memory",
+    "topic_id": "working-memory",
+    "topic": "working-memory",
+    "title": "对比工作记忆机制并撰写笔记",
+    "action": "compare",
+    "deliverable": "工作记忆机制对比笔记",
+    "priority": "high",
+    "depends_on": [
+      "task-mann-basics"
+    ],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  },
+  {
+    "id": "task-long-term-memory-rag",
+    "topic_id": "long-term-memory-rag",
+    "topic": "long-term-memory-rag",
+    "title": "阅读LTM和RAG资料并撰写对比报告",
+    "action": "compare",
+    "deliverable": "RAG vs LTM对比报告",
+    "priority": "high",
+    "depends_on": [
+      "task-working-memory"
+    ],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  },
+  {
+    "id": "task-memory-taxonomy",
+    "topic_id": "memory-taxonomy",
+    "topic": "memory-taxonomy",
+    "title": "构建分类体系并绘制体系图",
+    "action": "synthesize",
+    "deliverable": "智能体记忆分类体系图",
+    "priority": "high",
+    "depends_on": [
+      "task-memory-dimensions",
+      "task-long-term-memory-rag"
+    ],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  },
+  {
+    "id": "task-paper-evolution",
+    "topic_id": "paper-evolution",
+    "topic": "paper-evolution",
+    "title": "整理论文演进时间线",
+    "action": "synthesize",
+    "deliverable": "论文演进时间线",
+    "priority": "high",
+    "depends_on": [
+      "task-mann-basics",
+      "task-working-memory",
+      "task-long-term-memory-rag"
+    ],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  },
+  {
+    "id": "task-reproduce-manntm",
+    "topic_id": "reproduce-manntm",
+    "topic": "reproduce-manntm",
+    "title": "复现NTM/MANN并运行实验",
+    "action": "practice",
+    "deliverable": "可运行的代码仓库",
+    "priority": "high",
+    "depends_on": [
+      "task-mann-basics",
+      "task-paper-evolution"
+    ],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  },
+  {
+    "id": "task-modern-memory-practice",
+    "topic_id": "modern-memory-practice",
+    "topic": "modern-memory-practice",
+    "title": "搭建带记忆智能体并评估",
+    "action": "practice",
+    "deliverable": "带长期记忆的智能体原型",
+    "priority": "medium",
+    "depends_on": [
+      "task-reproduce-manntm",
+      "task-long-term-memory-rag"
+    ],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  },
+  {
+    "id": "task-synthesis-and-outlook",
+    "topic_id": "synthesis-and-outlook",
+    "topic": "synthesis-and-outlook",
+    "title": "撰写综述框架和展望",
+    "action": "synthesize",
+    "deliverable": "综述框架草稿",
+    "priority": "high",
+    "depends_on": [
+      "task-memory-taxonomy",
+      "task-paper-evolution",
+      "task-reproduce-manntm"
+    ],
+    "createdAtISO": "2026-07-06T04:49:24.674Z"
+  }
+]
