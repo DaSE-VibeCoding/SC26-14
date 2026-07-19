@@ -1,0 +1,1838 @@
+{
+  "project": {
+    "title": "智能体记忆方法：论文演进与分类体系",
+    "domain": "智能体记忆方法",
+    "goal": "建立智能体记忆方法的论文演进与分类体系",
+    "current_level": "intermediate",
+    "target_level": "advanced",
+    "focus": [
+      "论文演进",
+      "分类体系"
+    ],
+    "estimated_hours": 28,
+    "retrieval_status": "executed",
+    "id": "agent-memory"
+  },
+  "search_queries": [
+    {
+      "query": "survey memory mechanisms in intelligent agents taxonomy",
+      "purpose": "overview"
+    },
+    {
+      "query": "Memory-Augmented Neural Networks survey 2023",
+      "purpose": "foundations"
+    },
+    {
+      "query": "agent memory architecture recent advances 2024",
+      "purpose": "recent"
+    },
+    {
+      "query": "taxonomy classification of memory in AI agents",
+      "purpose": "methods"
+    },
+    {
+      "query": "RAG for agent memory long-term memory integration",
+      "purpose": "applications"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications",
+      "url": "https://arxiv.org/html/2312.06141v2",
+      "summary": "# Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications. It covers different memory types, like sensory, short-term, and long-term memory, linking psychological theories with AI applications. The study investigates advanced architectures such as Hopfield Networks, Neural Turing Machines, Correlation Matrix Memories, Memformer, and Neural Attention Memory, explaining how they work and where they excel. It dives into real-world uses of MANNs across Natural Language Processing, Computer Vision, Multimodal Learning, and Retrieval Models, showing how memory boosters enhance accuracy, efficiency, and reliability in AI tasks. Memory-augmented neural networks have emerged",
+      "score": 0.9125066,
+      "query": "Memory-Augmented Neural Networks survey 2023"
+    },
+    {
+      "title": "Compare long-term memory with Retrieval-Augmented Generation - Amazon Bedrock AgentCore",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory-ltm-rag.html",
+      "summary": "Long-term memory in Amazon Bedrock AgentCore Memory serves as persistent storage for session-specific context, enabling agents to maintain continuity and personalization across interactions. This memory type is ideal for tracking who the user is, what has happened in previous sessions, and maintaining state across multi-step workflows. Retrieval-Augmented Generation (RAG) complements long-term memory by providing access to authoritative, current information from large-scale repositories. One option for integrating RAG into your agent is to use an Amazon Bedrock Knowledge Base. The key distinction lies in their complementary roles: long-term memory handles personal context and session continu",
+      "score": 0.90289277,
+      "query": "RAG for agent memory long-term memory integration"
+    },
+    {
+      "title": "[2312.06141] Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications",
+      "url": "https://arxiv.org/abs/2312.06141",
+      "summary": "# Computer Science > Artificial Intelligence. # Title:Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications. | Subjects: | Artificial Intelligence (cs.AI) |. | Cite as: | arXiv:2312.06141 [cs.AI] |. |  | (or  arXiv:2312.06141v2 [cs.AI] for this version) |. |  |  Focus to learn more  arXiv-issued DOI via DataCite |. ## Submission history. ## Access Paper:. ### Current browse context:. ## BibTeX formatted citation. # Bibliographic and Citation Tools. # Code, Data and Media Associated with this Article. # Recommenders and Search Tools. # arXivLabs: experimental projects with community collaborators. arXivLabs is a framework that allows collaborators to develop and sh",
+      "score": 0.8286204,
+      "query": "Memory-Augmented Neural Networks survey 2023"
+    },
+    {
+      "title": "[PDF] Meta-Learning with Memory-Augmented Neural Networks",
+      "url": "https://www.cs.utexas.edu/~yukez/cs391r_fall2023/slides/pre_10-12_Amritha.pdf",
+      "summary": "Source: Fortune.com CS391R: Robot Learning (Fall 2023) 4 Motivation ● The proposed memory-augmented neural network demonstrates the ability to rapidly assimilate new data and make accurate predictions after only a few samples, potentially overcoming the challenges of one-shot learning. CS391R: Robot Learning (Fall 2023) 5 Problem Setting ● Objective: Develop memory-augmented neural networks for meta-learning, enabling rapid adaptation to new tasks. ● Test on never-seen classes Source: Meta-Learning with Memory-Augmented Neural Networks (Supplementary Material) CS391R: Robot Learning (Fall 2023) 17 Experimental Results ● Machine v.s. Human CS391R: Robot Learning (Fall 2023) 18 Class Represent",
+      "score": 0.81025416,
+      "query": "Memory-Augmented Neural Networks survey 2023"
+    },
+    {
+      "title": "Why AI Agents Need Long-Term Memory, Not Retrieval - XTrace",
+      "url": "https://xtrace.ai/blog/rag-vs-long-term-memory-ai-agents",
+      "summary": "# Beyond RAG: Why AI Agents Need Long-Term Memory, Not Retrieval. RAG is great for reading a library, but it can’t write an autobiography. **Definition | RAG (Retrieval-Augmented Generation):** A technique for connecting a language model to an external knowledge source so it can answer questions using information it wasn't trained on. **Definition | Agentic Memory**: A read-write system that tracks the evolving state of a user or workflow: preferences, decisions, corrections, and history. **Definition | Stateful Agent Architecture:** A system design where an AI agent maintains and updates what is currently true (such as preferences, tasks, and decisions) over time, rather than relying solely",
+      "score": 0.78413767,
+      "query": "RAG for agent memory long-term memory integration"
+    },
+    {
+      "title": "RAG Is Not Agent Memory | Letta",
+      "url": "https://www.letta.com/blog/rag-vs-agent-memory",
+      "summary": "# RAG Is Not Agent Memory. RAG Is Not Agent Memory artwork. RAG (“retrieval augmented generation”) is currently the go-to solution whenever we need to connect LLMs to external sources of information. RAG is even used as a form of memory for conversational agents, by retrieving old messages that are semantically similar to the most recent message. Although RAG provides a way to connect LLMs and agents to more data than what can fit into context, it doesn’t come without its limitations and risks. Even if you’re confident your LLM has the information users need in its weights, you may still want to connect it to external data to minimize the chances of hallucination. For example, if you want yo",
+      "score": 0.7732339,
+      "query": "RAG for agent memory long-term memory integration"
+    },
+    {
+      "title": "From Storage to Experience: A Survey on the Evolution of LLM ...",
+      "url": "https://www.preprints.org/manuscript/202601.0618",
+      "summary": "# From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms. To bridge this gap, this survey proposes a novel evolutionary framework for LLM agent memory mechanisms, formalizing the development process into three stages: Storage (trajectory preservation), Reflection (trajectory refinement), and Experience (trajectory abstraction). We first formally define these three stages before analyzing the three core drivers of this evolution: the necessity for long-range consistency, the challenges in dynamic environments, and the ultimate goal of continual learning. By mitigating this deficiency, memory mechanisms underpin the robust operation of LLM-based agents and pave th",
+      "score": 0.769306,
+      "query": "survey memory mechanisms in intelligent agents taxonomy"
+    },
+    {
+      "title": "Survey on Memory Mechanisms in LLM Agents | PDF | Memory | Evaluation",
+      "url": "https://www.scribd.com/document/870458498/2404-13501v1",
+      "summary": "# Survey on Memory Mechanisms in LLM Agents. ## Uploaded by. AI-enhanced title and description. This document presents a comprehensive survey on the memory mechanisms of large language model (LLM) based agents, highlighting their importance in enabling self-evolving capabilities for real-world problem-solving. It reviews existing memory designs, evaluates their effectiveness, and discusses various applications where memory plays a crucial role. Additionally, the paper identifies limitations in current research and suggests future directions for enhancing memory in LLM-based agents. ## Share this document. ## Footer menu. ## Support. ## Legal. ## Social. ## Get our free apps. Scribd - Downloa",
+      "score": 0.767429,
+      "query": "survey memory mechanisms in intelligent agents taxonomy"
+    },
+    {
+      "title": "What Is AI Agent Memory? | IBM",
+      "url": "https://www.ibm.com/think/topics/ai-agent-memory",
+      "summary": "*   [Welcome](https://www.ibm.com/think/ai-agents#605511093). *   [Overview](https://www.ibm.com/think/topics/ai-agents#7281535). *   [What is agentic AI?](https://www.ibm.com/think/topics/agentic-ai#2095054954). *   [Overview](https://www.ibm.com/think/topics/ai-agent-development#1083937704). *   [Building AI agents](https://www.ibm.com/think/topics/how-to-build-an-ai-agent#1083937709). *   [Overview](https://www.ibm.com/think/topics/ai-agent-types#72820454). *   [Overview](https://www.ibm.com/think/topics/components-of-ai-agents#498277090). *   [Communication](https://www.ibm.com/think/topics/ai-agent-communication#498277088). *   [Learning](https://www.ibm.com/think/topics/ai-agent-learni",
+      "score": 0.735737,
+      "query": "taxonomy classification of memory in AI agents"
+    },
+    {
+      "title": "Memory in LLM-based Multi-agent Systems: Mechanisms, Challenges, and Collective Intelligence",
+      "url": "https://www.techrxiv.org/doi/10.36227/techrxiv.176539617.79044553",
+      "summary": "To learn more, view the following link: Privacy Policy. We are currently preparing a transition to a new platform. They should not be regarded as conclusive, guide clinical practice/health-related behavior, or be reported in the media as established information. # Memory in LLM-based Multi-agent Systems: Mechanisms, Challenges, and Collective Intelligence. Authors: Shanglin Wu0009-0005-7550-2851shanglin.wu@emory.edu and Kai ShuAuthors Info & Affiliations. While LLM-based single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review. Our survey reveals that memory in LLM-MAS is not a trivial extension of single-agent",
+      "score": 0.7171114,
+      "query": "survey memory mechanisms in intelligent agents taxonomy"
+    },
+    {
+      "title": "AI Agent Memory 2026: Progress Benchmark Report ...",
+      "url": "https://mem0.ai/blog/state-of-ai-agent-memory-2026",
+      "summary": "Graph memory in AI agents was largely experimental in 2024. By 2026, the production pattern will have changed. The important shift is not “every",
+      "score": 0.7116118,
+      "query": "agent memory architecture recent advances 2024"
+    },
+    {
+      "title": "Making Sense of Memory in AI Agents – Leonie Monigatti",
+      "url": "https://www.leoniemonigatti.com/blog/memory-in-ai-agents.html",
+      "summary": "Study notes on agent memory management: How agents remember, recall, and (struggle to) forget information. I’ve been catching up on the topic of **memory management for AI agents** recently and was overwhelmed by the amount of new terminology and concepts. Memory in AI agents is the ability to remember and recall important information across multiple user interactions. Therefore, to enable an LLM agent to recall what was said earlier in this conversation or in a previous session, developers must provide it with access to past interactions from the current and past conversations. * **Out-of-context memory (Long-term memory)** refers to the information stored *in external storage*, such as a (",
+      "score": 0.65966886,
+      "query": "taxonomy classification of memory in AI agents"
+    },
+    {
+      "title": "The Four Types of Memory Every AI Agent Needs",
+      "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo",
+      "summary": "The Four Types of Memory Every AI Agent Needs\nIBM Technology\n1730000 subscribers\n2769 likes\n87563 views\n26 May 2026\nLearn more about AI Agents here → https://ibm.biz/~OSlmklt3a\n\nAI agents remember in more than one way. Martin Keen explains the four types of memory AI agents use, from context windows to learned experience. See how working, semantic, procedural, and episodic memory power real agentic systems.\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~RcPTLwx76\n\n#aiagents #aimemory #contextwindow #aiarchitecture\n97 comments\n",
+      "score": 0.64773196,
+      "query": "taxonomy classification of memory in AI agents"
+    },
+    {
+      "title": "A-MEM: Agentic Memory for LLM Agents",
+      "url": "https://arxiv.org/pdf/2502.12110",
+      "summary": "by W Xu · 2025 · Cited by 852 — Our system introduces an agentic memory architecture that enables autonomous and flexible memory management for LLM agents. For each new memory,",
+      "score": 0.5444871,
+      "query": "agent memory architecture recent advances 2024"
+    },
+    {
+      "title": "The Architecture of Memory: How AI Agents Remember ...",
+      "url": "https://medium.com/ai-simplified-in-plain-english/the-architecture-of-memory-how-ai-agents-remember-forget-and-learn-4cd040420927",
+      "summary": "The latest research as of March 2026 points to five directions that will define the next 18 months of memory system development: RL-driven",
+      "score": 0.3838728,
+      "query": "agent memory architecture recent advances 2024"
+    }
+  ],
+  "path_stages": [
+    {
+      "id": "stage-1",
+      "title": "记忆基础与概念建立",
+      "sequence": 1,
+      "purpose": "从心理学认知理论出发，建立智能体记忆的基本概念和分类维度，为后续技术分析提供共同语言和评估框架。",
+      "entry_criteria": [
+        "了解基础的机器学习与神经网络概念",
+        "对智能体有基本认识"
+      ],
+      "milestone": "能用自己的语言区分感觉记忆、工作记忆、长期记忆，并列举AI中的对应实现。",
+      "stage_output": "一份记忆分类概念图（含认知映射）"
+    },
+    {
+      "id": "stage-2",
+      "title": "核心记忆机制与技术",
+      "sequence": 2,
+      "purpose": "深入掌握记忆增强神经网络、工作记忆读写机制和长期记忆存储检索的核心技术，形成技术视野。",
+      "entry_criteria": [
+        "完成Stage1",
+        "熟悉RNN、注意力机制基础"
+      ],
+      "milestone": "能解释NTM、DNC、MANN、Transformer记忆、RAG等的工作原理及其优缺点。",
+      "stage_output": "核心机制对比表（NTM/DNC/MANN/Transformer Memory/RAG）"
+    },
+    {
+      "id": "stage-3",
+      "title": "分类体系与比较分析",
+      "sequence": 3,
+      "purpose": "基于已有技术，构建系统性的智能体记忆分类体系，并对关键设计维度进行比较，梳理论文演进脉络。",
+      "entry_criteria": [
+        "完成Stage2",
+        "理解记忆的不同维度（容量、持久性、读写接口）"
+      ],
+      "milestone": "产出一个包含至少两个维度的分类体系，并能定位现有论文；绘制出2014年至今的论文演进时间线。",
+      "stage_output": "分类体系文档 + 论文演进时间线"
+    },
+    {
+      "id": "stage-4",
+      "title": "实践与复现",
+      "sequence": 4,
+      "purpose": "通过复现经典模型和搭建现代记忆系统，将理论转化为实践能力，验证理解深度。",
+      "entry_criteria": [
+        "完成Stage3",
+        "具备Python和PyTorch编程能力"
+      ],
+      "milestone": "能独立实现简化NTM/MANN并在Toy Task上运行；能部署带长期记忆的智能体。",
+      "stage_output": "可运行代码仓库 + 智能体原型"
+    },
+    {
+      "id": "stage-5",
+      "title": "综合与前沿探索",
+      "sequence": 5,
+      "purpose": "整合全部知识，撰写综述框架，评估最新趋势，形成自己的研究判断，达到系统性深度。",
+      "entry_criteria": [
+        "完成Stage4",
+        "已阅读至少10篇相关论文"
+      ],
+      "milestone": "能绘制论文演进路线图，并写出一篇综述框架（含分类体系应用）。",
+      "stage_output": "论文演进路线图 + 综述草稿（1500字以上）"
+    }
+  ],
+  "topics": [
+    {
+      "id": "memory-foundations",
+      "title": "记忆基础与认知隐喻",
+      "type": "prerequisite",
+      "description": "从心理学认知理论出发理解记忆基本类型（感觉、短期、长期、程序性、情景性等），并映射到AI中的记忆概念。",
+      "learning_objective": "能够将认知记忆概念与AI记忆组件一一对应，解释为何AI需要多种记忆类型。",
+      "difficulty": "beginner",
+      "depth": "overview",
+      "stage_id": "stage-1",
+      "stage": "",
+      "sequence": 1,
+      "prerequisite_ids": [],
+      "capability_gain": "建立认知-计算双重语言，能阅读认知类论文并复用其术语。",
+      "deliverable": "记忆概念映射图（认知→AI）",
+      "assessment": "能口头解释工作记忆如何对应Transformer的上下文窗口，并指出区别。",
+      "rationale": "任何智能体记忆分类体系都依赖于认知隐喻，此阶段建立共同参照系可避免后续术语混淆。",
+      "estimated_minutes": 150,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "",
+        "previous_topic_title": "",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    },
+    {
+      "id": "memory-dimensions",
+      "title": "记忆维度与分类框架",
+      "type": "prerequisite",
+      "description": "从持久性、容量、读写方式、寻址机制、可学习性等维度建立记忆分类的坐标轴，为后续分类体系提供分析框架。",
+      "learning_objective": "能列出5个以上记忆维度，并针对每个维度对比不同记忆模型的差异。",
+      "difficulty": "beginner",
+      "depth": "standard",
+      "stage_id": "stage-1",
+      "stage": "",
+      "sequence": 2,
+      "prerequisite_ids": [
+        "memory-foundations"
+      ],
+      "capability_gain": "掌握系统化分类的视角，能独立评估新记忆模型在各维度上的位置。",
+      "deliverable": "记忆维度分析表格（含维度定义与对比）",
+      "assessment": "给定一个新的记忆机制描述（如A-MEM），能用维度框架快速给出分类评价。",
+      "rationale": "分类体系需要分析工具，此topic提供工具本身，使后续分类有标准尺子。",
+      "estimated_minutes": 120,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "",
+        "previous_topic_title": "",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    },
+    {
+      "id": "mann-basics",
+      "title": "记忆增强神经网络基础",
+      "type": "core",
+      "description": "系统学习NTM、DNC、MANN等经典记忆增强网络的设计思想、读写头和寻址机制。",
+      "learning_objective": "能解释NTM的LSTM控制器+外部矩阵的工作原理，以及DNC的改进之处。",
+      "difficulty": "intermediate",
+      "depth": "standard",
+      "stage_id": "stage-2",
+      "stage": "",
+      "sequence": 1,
+      "prerequisite_ids": [
+        "memory-foundations"
+      ],
+      "capability_gain": "理解显式记忆模块与传统RNN/Transformer相融合的范式。",
+      "deliverable": "NTM/DNC机制图解与伪代码",
+      "assessment": "能实现NTM的寻址（Interpolation、Shift、Sharpening）在纸上推导。",
+      "rationale": "这些是记忆增强网络的基石，几乎所有后续工作都受其影响，是论文演进的重要起点。",
+      "estimated_minutes": 180,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "mann-basics",
+        "previous_topic_title": "记忆增强神经网络（MANN）基础",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    },
+    {
+      "id": "working-memory",
+      "title": "工作记忆与Transformer记忆",
+      "type": "core",
+      "description": "探索Transformer如何实现工作记忆（注意力上下文窗口、Compressive Transformer、Memformer等），并与NTM对比。",
+      "learning_objective": "能分析Transformer注意力机制作为工作记忆的优缺点，理解压缩记忆设计的动机。",
+      "difficulty": "intermediate",
+      "depth": "standard",
+      "stage_id": "stage-2",
+      "stage": "",
+      "sequence": 2,
+      "prerequisite_ids": [
+        "mann-basics"
+      ],
+      "capability_gain": "将注意力机制重新理解为工作记忆，打通记忆增强和Transformer两条线。",
+      "deliverable": "工作记忆机制对比笔记（NTM vs Transformer vs Memformer）",
+      "assessment": "能解释为什么Compressive Transformer需要压缩操作，并分析其与NTM中的记忆复用有何异同。",
+      "rationale": "工作记忆是智能体在线交互的核心，Transformer是当前主流架构，必须衔接两者。",
+      "estimated_minutes": 180,
+      "card": {
+        "summary": "工作记忆是智能体在短时间内存储和操作信息的核心机制，支持动态更新与关系推理，区别于被动缓存的上文窗口。",
+        "importance": "工作记忆是智能体实现实时交互与复杂推理的基础，在智能体记忆体系中连接感知与长期记忆，是理解后续检索RAG和记忆巩固的关键前置模块。",
+        "core_ideas": [
+          {
+            "title": "工作记忆网络",
+            "content": "一种记忆网络架构，整合外部记忆存储与注意力机制，并增加专门的工作记忆存储和推理模块，实现关系推理能力，同时将计算复杂度从二次方降至线性。"
+          },
+          {
+            "title": "认知机制分类",
+            "content": "在基础智能体记忆的认知机制维度中，工作记忆被列为独立机制，与情景记忆、语义记忆、感知记忆和程序记忆并列。"
+          },
+          {
+            "title": "工作记忆与上下文窗口的区别",
+            "content": "工作记忆支持主动操作、更新和推理，而上下文窗口仅是被动缓存，无法动态管理。"
+          },
+          {
+            "title": "容量与动态管理",
+            "content": "工作记忆容量有限，需要有效的存储、更新和检索机制来维持其在小时间尺度上的高效运作。"
+          }
+        ],
+        "mechanism": [
+          {
+            "step": "外部记忆存储",
+            "description": "智能体将输入信息编码并存储到外部记忆矩阵中，作为后续操作的原始数据池。"
+          },
+          {
+            "step": "注意力检索",
+            "description": "通过注意力机制从外部记忆中提取与当前查询最相关的记忆片段。"
+          },
+          {
+            "step": "工作记忆推理",
+            "description": "将检索到的记忆放入工作记忆存储区，并利用关系推理模块对这些记忆进行组合和交互，得出新推论。"
+          },
+          {
+            "step": "动态更新",
+            "description": "根据当前任务反馈，更新工作记忆中的内容，可能包括替换、合并或删除不再需要的信息。"
+          },
+          {
+            "step": "输出与巩固",
+            "description": "推理结果被用于生成响应或行动，同时部分工作记忆信息可选择性地巩固到长期记忆中。"
+          }
+        ],
+        "applications": [
+          {
+            "scenario": "文本问答",
+            "description": "在bAbI数据集上，工作记忆网络通过关系推理实现联合训练下所有20个任务的低于0.5%的错误率。"
+          },
+          {
+            "scenario": "视觉问答",
+            "description": "在NLVR数据集上，工作记忆网络处理视觉语言组合任务，利用工作记忆存储和推理模块分析图像中的关系。"
+          },
+          {
+            "scenario": "智能体交互",
+            "description": "在动态多步骤任务中，智能体利用工作记忆跟踪当前状态、历史动作和环境反馈，以规划下一步行动。"
+          }
+        ],
+        "limitations": [
+          {
+            "title": "容量约束",
+            "description": "工作记忆存储空间有限，当需要处理大量并行信息时可能成为瓶颈，需依赖注意力机制筛选关键信息。"
+          },
+          {
+            "title": "计算与延迟权衡",
+            "description": "尽管工作记忆网络将复杂度降至线性，但在记忆规模很大时仍可能引入显著延迟，影响实时性。"
+          },
+          {
+            "title": "长期依赖弱",
+            "description": "工作记忆主要处理短期信息，对于需要跨越长时间间隔的任务，必须依赖长期记忆的互补。"
+          }
+        ],
+        "related_concepts": [
+          {
+            "title": "记忆增强神经网络（MANN）",
+            "relation": "前置基础：工作记忆网络是MANN的一种变体，在外部记忆和注意力机制基础上增加了工作记忆推理模块。"
+          },
+          {
+            "title": "检索RAG",
+            "relation": "后置应用：工作记忆指导如何从RAG（检索增强生成）中获取并操作外部知识。"
+          },
+          {
+            "title": "记忆巩固",
+            "relation": "后置过程：工作记忆中的内容通过巩固机制转化为长期记忆，实现知识沉淀。"
+          }
+        ],
+        "learning_path": [
+          {
+            "order": 1,
+            "title": "掌握记忆增强神经网络基础",
+            "goal": "理解外部记忆、注意力机制和端到端可微分训练原理。"
+          },
+          {
+            "order": 2,
+            "title": "学习工作记忆网络架构",
+            "goal": "掌握工作记忆存储与关系推理模块的设计，以及如何降低计算复杂度。"
+          },
+          {
+            "order": 3,
+            "title": "区分工作记忆与上下文窗口",
+            "goal": "明确两者在存储方式、操作灵活性和更新机制上的本质差异。"
+          },
+          {
+            "order": 4,
+            "title": "了解工作记忆在智能体中的应用",
+            "goal": "通过问答和交互场景理解工作记忆如何提升实时推理能力。"
+          },
+          {
+            "order": 5,
+            "title": "连接后续模块",
+            "goal": "学习如何将工作记忆与检索RAG和记忆巩固系统集成。"
+          }
+        ],
+        "key_takeaways": [
+          "工作记忆是智能体实时操作信息的核心机制，不同于被动上下文窗口。",
+          "工作记忆网络通过专门推理模块实现了高效的关系推理。",
+          "在智能体系统中，工作记忆容量有限且需动态管理。",
+          "工作记忆是连接短期交互与长期存储的桥梁。"
+        ],
+        "representative_works": [
+          {
+            "title": "Working Memory Networks: Augmenting Memory Networks with a Relational Reasoning Module",
+            "contribution": "提出工作记忆网络架构，引入工作记忆存储和推理模块，实现关系推理并降低复杂度，在bAbI和NLVR上取得新SOTA。",
+            "source_index": 4
+          },
+          {
+            "title": "Rethinking Memory Mechanisms of Foundation Agents in the Second Half: A Survey",
+            "contribution": "将工作记忆列为智能体认知机制的一种，并给出与情景、语义等记忆并置的分类框架。",
+            "source_index": 5
+          }
+        ],
+        "citations": [
+          {
+            "claim": "工作记忆网络在bAbI-10k联合训练中实现了平均错误率低于0.5%。",
+            "source_index": 4
+          },
+          {
+            "claim": "工作记忆网络将关系网络的计算复杂度从二次方降至线性。",
+            "source_index": 4
+          },
+          {
+            "claim": "工作记忆是基础智能体记忆的认知机制之一，包括视频和文本搜索。",
+            "source_index": 5
+          }
+        ],
+        "evidence_note": "卡片核心内容主要基于来源4（工作记忆网络论文）和来源5（综述），来源1、2、3、6、7、8提供背景但未直接引用具体结论。关于工作记忆与上下文窗口的详细区别以及容量管理的描述部分来自通用知识，在来源中未明确表述；机制步骤中的动态更新和输出巩固是结合来源1的维护模块和应用场景推断的，需进一步验证。",
+        "generatedAtISO": "2026-07-03T06:18:37.058Z",
+        "status": "accepted",
+        "sourceCount": 8,
+        "sourceRefs": [
+          {
+            "source_index": 1,
+            "id": "arxiv-2606-24775-awtago",
+            "provider": "arxiv",
+            "title": "Are We Ready For An Agent-Native Memory System?",
+            "url": "http://arxiv.org/abs/2606.24775v1",
+            "pdfUrl": "https://arxiv.org/pdf/2606.24775v1",
+            "authors": [
+              "Wei Zhou",
+              "Xuanhe Zhou",
+              "Shaokun Han",
+              "Hongming Xu",
+              "Guoliang Li",
+              "Zhiyu Li",
+              "Feiyu Xiong",
+              "Fan Wu"
+            ],
+            "year": 2026,
+            "venue": "arXiv",
+            "summary": "Memory for large language model (LLM) agents has rapidly evolved from simple retrieval-augmented mechanisms into a data management system that supports persistent information storage, retrieval, update, consolidation, and dynamic lifecycle governance throughout agent execution. Despite this evolution, existing evaluations still benchmark agent memory mainly through end-to-end task success metrics (e.g., F1, BLEU), while treating the underlying system as a monolithic black box. As a result, critical system-level concerns, including operational costs, architectural trade-offs across memory modules, and robustness under dynamic knowledge updates, remain insufficiently explored. In this paper, we present a systematic experimental study of agent memory from a data management perspective. We propose an analytical framework that decomposes agent memory into four core modules: memory representation and storage, extraction, retrieval and routing, and maintenance. Under this framework, we evaluate 12 representative memory systems and two reference baselines across five benchmark workloads spanning 11 datasets. Our extensive end-to-end evaluation shows that no single architecture dominates across all scenarios; instead, effectiveness depends heavily on how well the memory structure aligns with the workload bottleneck. Furthermore, through fine-grained ablation studies, we quantify their individual effects on representation fidelity, retrieval precision, update correctness, and long-horizon stability. Finally, we reveal cost-performance trade-offs under realistic workloads, showing localized maintenance is more cost-efficient than global reorganization. Based on these findings, we identify promising directions towards building truly agent-native memory systems. The code is publicly available at https://github.com/OpenDataBox/MemoryData.",
+            "query": "working memory mechanism agent",
+            "recommendationTier": "must_read",
+            "dailyPaperScore": 12,
+            "evidenceQuality": "ar5iv_ready",
+            "scoreReasons": [
+              "Topic 命中：memory、agent、consolidation",
+              "daily-papers 正向词：agent memory",
+              "arXiv 类别匹配：cs.CL",
+              "近两年论文",
+              "可走 ar5iv 全文链路"
+            ]
+          },
+          {
+            "source_index": 2,
+            "id": "arxiv-2605-27825-pl5n3q",
+            "provider": "arxiv",
+            "title": "MRMMIA: Membership Inference Attacks on Memory in Chat Agents",
+            "url": "http://arxiv.org/abs/2605.27825v1",
+            "pdfUrl": "https://arxiv.org/pdf/2605.27825v1",
+            "authors": [
+              "Kai Chen",
+              "Yan Pang",
+              "Tianhao Wang"
+            ],
+            "year": 2026,
+            "venue": "arXiv",
+            "summary": "Membership inference attacks (MIAs) test whether a target data record belongs to a system's private data, and have become a standard tool to measure privacy leakage in machine learning systems. Prior work has primarily focused on training corpora or retrieval databases. However, MIAs against agent memory have received less attention, even though such memory can contain sensitive user-agent interactions, retrieved facts, and user preferences. Therefore, in this work, we focus on chat agent memory MIAs, where an adversary infers whether a candidate memory unit belongs to the chat agent's memory store. We propose Multi-Recall Memory MIA (MRMMIA), a unified attack that utilizes multiple recall probes to the agent to extract the membership signal across black-box, gray-box, and white-box settings. Our experiments demonstrate that MRMMIA consistently outperforms baselines. Our results expose the privacy risk in agents and provide an initial evaluation framework for membership leakage in chat-agent memory systems.",
+            "query": "working memory mechanism agent",
+            "recommendationTier": "must_read",
+            "dailyPaperScore": 11,
+            "evidenceQuality": "ar5iv_ready",
+            "scoreReasons": [
+              "Topic 命中：memory、agent",
+              "daily-papers 正向词：agent memory",
+              "arXiv 类别匹配：cs.LG",
+              "近两年论文",
+              "可走 ar5iv 全文链路"
+            ]
+          },
+          {
+            "source_index": 3,
+            "id": "arxiv-2512-21309-awpxlg",
+            "provider": "arxiv",
+            "title": "A Plan Reuse Mechanism for LLM-Driven Agent",
+            "url": "http://arxiv.org/abs/2512.21309v2",
+            "pdfUrl": "https://arxiv.org/pdf/2512.21309v2",
+            "authors": [
+              "Guopeng Li",
+              "Ruiqi Wu",
+              "Haisheng Tan"
+            ],
+            "year": 2025,
+            "venue": "arXiv",
+            "summary": "Integrating large language models (LLMs) into personal assistants, like Xiao Ai and Blue Heart V, effectively enhances their ability to interact with humans, solve complex tasks, and manage IoT devices. Such assistants are also termed LLM-driven agents. Upon receiving user requests, the LLM-driven agent generates plans using an LLM, executes these plans through various tools, and then returns the response to the user. During this process, the latency for generating a plan with an LLM can reach tens of seconds, significantly degrading user experience. Real-world dataset analysis shows that about 30% of the requests received by LLM-driven agents are identical or similar, which allows the reuse of previously generated plans to reduce latency. However, it is difficult to accurately define the similarity between the request texts received by the LLM-driven agent through directly evaluating the original request texts. Moreover, the diverse expressions of natural language and the unstructured format of plan texts make implementing plan reuse challenging. To address these issues, we present and implement a plan reuse mechanism for LLM-driven agents called AgentReuse. AgentReuse leverages the similarities and differences among requests' semantics and uses intent classification to evaluate the similarities between requests and enable the reuse of plans. Experimental results based on a real-world dataset demonstrate that AgentReuse achieves a 93% effective plan reuse rate, an F1 score of 0.9718, and an accuracy of 0.9459 in evaluating request similarities, reducing latency by 93.12% compared with baselines without using the reuse mechanism.",
+            "query": "working memory mechanism agent",
+            "recommendationTier": "must_read",
+            "dailyPaperScore": 10,
+            "evidenceQuality": "ar5iv_ready",
+            "scoreReasons": [
+              "Topic 命中：mechanism、agent",
+              "arXiv 类别匹配：cs.MA",
+              "近两年论文",
+              "可走 ar5iv 全文链路"
+            ]
+          },
+          {
+            "source_index": 4,
+            "id": "arxiv-1805-09354-b4c2rk",
+            "provider": "arxiv",
+            "title": "Working Memory Networks: Augmenting Memory Networks with a Relational Reasoning Module",
+            "url": "http://arxiv.org/abs/1805.09354v1",
+            "pdfUrl": "https://arxiv.org/pdf/1805.09354v1",
+            "authors": [
+              "Juan Pavez",
+              "Héctor Allende",
+              "Héctor Allende-Cid"
+            ],
+            "year": 2018,
+            "venue": "arXiv",
+            "summary": "During the last years, there has been a lot of interest in achieving some kind of complex reasoning using deep neural networks. To do that, models like Memory Networks (MemNNs) have combined external memory storages and attention mechanisms. These architectures, however, lack of more complex reasoning mechanisms that could allow, for instance, relational reasoning. Relation Networks (RNs), on the other hand, have shown outstanding results in relational reasoning tasks. Unfortunately, their computational cost grows quadratically with the number of memories, something prohibitive for larger problems. To solve these issues, we introduce the Working Memory Network, a MemNN architecture with a novel working memory storage and reasoning module. Our model retains the relational reasoning abilities of the RN while reducing its computational complexity from quadratic to linear. We tested our model on the text QA dataset bAbI and the visual QA dataset NLVR. In the jointly trained bAbI-10k, we set a new state-of-the-art, achieving a mean error of less than 0.5%. Moreover, a simple ensemble of two of our models solves all 20 tasks in the joint version of the benchmark.",
+            "query": "working memory mechanism agent",
+            "recommendationTier": "must_read",
+            "dailyPaperScore": 15,
+            "evidenceQuality": "ar5iv_ready",
+            "scoreReasons": [
+              "Topic 命中：working、memory",
+              "daily-papers 正向词：working memory、memory network",
+              "arXiv 类别匹配：cs.CL",
+              "可走 ar5iv 全文链路"
+            ]
+          },
+          {
+            "source_index": 5,
+            "id": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+            "provider": "tavily",
+            "title": "Rethinking Memory Mechanisms of Foundation Agents in the Second Half: A Survey",
+            "url": "https://arxiv.org/html/2602.06052v2",
+            "pdfUrl": "https://arxiv.org/pdf/2602.06052",
+            "authors": [],
+            "year": null,
+            "venue": "",
+            "summary": "In this survey, we provide a unified view of foundation agent memory along three dimensions: *memory substrate* (internal and external), *cognitive mechanism* (episodic, semantic, sensory, working, and procedural), and *memory subject* (agent- and user-centric). This marks the end of the “first half” of AI development, in which progress was primarily driven by training methods (Liu et al., 2024a), scaling (He et al., 2016; Achiam et al., 2023; Gu et al., 2025), and model architectures (Vaswani et al., 2017), which repeatedly pushed higher scores on standardized benchmarks (Wang et al., 2024m; Krizhevsky et al., 2012). As a result, LLMs and agents have rapidly evolved from static predictors,",
+            "query": "working memory mechanism agent",
+            "recommendationTier": "must_read",
+            "dailyPaperScore": 16,
+            "evidenceQuality": "ar5iv_ready",
+            "scoreReasons": [
+              "Topic 命中：working、memory、mechanism",
+              "daily-papers 正向词：memory mechanism、agent memory",
+              "可走 ar5iv 全文链路"
+            ]
+          },
+          {
+            "source_index": 6,
+            "id": "tavily-https-arxiv-org-abs-2404-13501-1jyrb7",
+            "provider": "tavily",
+            "title": "A Survey on the Memory Mechanism of Large Language ...",
+            "url": "https://arxiv.org/abs/2404.13501",
+            "pdfUrl": "https://arxiv.org/pdf/2404.13501",
+            "authors": [],
+            "year": null,
+            "venue": "",
+            "summary": "# Computer Science > Artificial Intelligence. # Title:A Survey on the Memory Mechanism of Large Language Model based Agents. | Comments: | 39 pages, 5 figures, 4 tables |. | Subjects: | Artificial Intelligence (cs.AI) |. | Cite as: | arXiv:2404.13501 [cs.AI] |. | | (or arXiv:2404.13501v1 [cs.AI] for this version) |. | | Focus to learn more arXiv-issued DOI via DataCite |. ## BibTeX formatted citation. # Bibliographic and Citation Tools. # Code, Data and Media Associated with this Article. # Recommenders and Search Tools. # arXivLabs: experimental projects with community collaborators. arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on",
+            "query": "working memory mechanism agent",
+            "recommendationTier": "must_read",
+            "dailyPaperScore": 11,
+            "evidenceQuality": "ar5iv_ready",
+            "scoreReasons": [
+              "Topic 命中：memory、mechanism",
+              "daily-papers 正向词：memory mechanism",
+              "可走 ar5iv 全文链路"
+            ]
+          },
+          {
+            "source_index": 7,
+            "id": "tavily-https-arxiv-org-html-2602-16313v1-jrvreb",
+            "provider": "tavily",
+            "title": "Benchmarking Agent Memory in Interdependent Multi ...",
+            "url": "https://arxiv.org/html/2602.16313v1",
+            "pdfUrl": "https://arxiv.org/pdf/2602.16313",
+            "authors": [],
+            "year": null,
+            "venue": "",
+            "summary": "# Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks. Existing evaluations of agents with memory typically assess memorization and action in isolation. Another class focuses on agent acting in single-session tasks without the need for long-term memory. However, in realistic settings, memorization and action are tightly coupled: agents acquire memory while interacting with the environment, and subsequently rely on that memory to solve future tasks. We introduce MemoryArena, a unified evaluation gym for benchmarking agent memory in multi-session Memory-Agent-Environment loops. where agents must learn from earlier actions and feedback by distilling experiences into memory,",
+            "query": "working memory mechanism agent",
+            "recommendationTier": "must_read",
+            "dailyPaperScore": 11,
+            "evidenceQuality": "ar5iv_ready",
+            "scoreReasons": [
+              "Topic 命中：memory、agent",
+              "daily-papers 正向词：agent memory",
+              "可走 ar5iv 全文链路"
+            ]
+          },
+          {
+            "source_index": 8,
+            "id": "semantic_scholar-https-www-semanticscholar-org-paper-desi-yxt9y9",
+            "provider": "semantic_scholar",
+            "title": "Design for a working memory. - Semantic Scholar",
+            "url": "https://www.semanticscholar.org/paper/Design-for-a-working-memory.-Oberauer/af454c02c0b788f60b1fbf6505760c7b37d67820",
+            "pdfUrl": "",
+            "authors": [],
+            "year": null,
+            "venue": "",
+            "summary": "A common mechanism capable of modelling working memory and its interaction with long-term memory is discussed, focussing on memory for verbal sequences.",
+            "query": "working memory mechanism agent",
+            "recommendationTier": "must_read",
+            "dailyPaperScore": 10,
+            "evidenceQuality": "abstract_ready",
+            "scoreReasons": [
+              "Topic 命中：working、memory、mechanism",
+              "daily-papers 正向词：working memory"
+            ]
+          }
+        ],
+        "acceptedAtISO": "2026-07-03T06:49:13.163Z"
+      },
+      "searchProfile": {
+        "query": "working memory mechanism agent",
+        "keywords": [
+          "working memory",
+          "short-term memory",
+          "memory mechanism",
+          "agent memory",
+          "context window",
+          "memory-augmented",
+          "transformer memory",
+          "episodic memory",
+          "memory retrieval",
+          "memory update",
+          "memory consolidation",
+          "working memory capacity",
+          "gated memory",
+          "neural memory",
+          "memory network",
+          "cognitive architecture"
+        ],
+        "negativeKeywords": [
+          "long-term memory only",
+          "memory optimization",
+          "database",
+          "cache",
+          "human memory disorder",
+          "Alzheimer",
+          "neuroscience only",
+          "brain imaging",
+          "fMRI",
+          "EEG",
+          "working memory training",
+          "child development",
+          "aging",
+          "schizophrenia",
+          "working memory task",
+          "n-back",
+          "digit span",
+          "visual working memory",
+          "spatial working memory",
+          "verbal working memory"
+        ],
+        "domainBoostKeywords": [
+          "agent working memory",
+          "context window management",
+          "memory-augmented agents",
+          "short-term memory in AI",
+          "attention memory",
+          "recurrent memory",
+          "state tracking",
+          "temporal memory",
+          "memory-based reasoning",
+          "episodic control"
+        ],
+        "arxivCategories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.LG",
+          "cs.MA",
+          "cs.RO",
+          "cs.NE",
+          "stat.ML"
+        ],
+        "minScore": 2,
+        "topN": 30,
+        "rationale": "主检索词聚焦智能体工作记忆机制，关键词覆盖同义术语和任务，negativeKeywords排除纯认知心理学和神经科学，domainBoostKeywords强调智能体相关的实现方法，arXiv类别涵盖AI、语言、学习、多智能体、机器人等方向。",
+        "updatedAtISO": "2026-07-03T06:17:19.413Z",
+        "source": "ai_generated"
+      },
+      "completed": true,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "working-memory",
+        "previous_topic_title": "工作记忆机制",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    },
+    {
+      "id": "long-term-memory-rag",
+      "title": "长期记忆与检索增强生成",
+      "type": "core",
+      "description": "深入了解长期记忆的持久化方式、检索增强生成（RAG）的原理与变体，以及RAG与原生记忆的边界。",
+      "learning_objective": "能鉴别LTM与RAG的区别与联系，并设计一个简单的RAG系统。",
+      "difficulty": "intermediate",
+      "depth": "standard",
+      "stage_id": "stage-2",
+      "stage": "",
+      "sequence": 3,
+      "prerequisite_ids": [
+        "working-memory"
+      ],
+      "capability_gain": "掌握长期记忆的核心技术栈，能够评估不同检索策略对记忆质量的影响。",
+      "deliverable": "RAG vs LTM对比报告（含优劣分析与适用场景）",
+      "assessment": "能解释为什么RAG不是真正的智能体记忆，并给出替代方案（如A-MEM）的改进方向。",
+      "rationale": "长期记忆是智能体持续学习的基础，RAG是当前最常用但常被误用的技术，需厘清。",
+      "estimated_minutes": 180,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "",
+        "previous_topic_title": "",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    },
+    {
+      "id": "memory-taxonomy",
+      "title": "智能体记忆分类体系构建",
+      "type": "core",
+      "description": "综合前序维度与具体技术，构建一个多维度、层次化的智能体记忆分类体系，包括认知类型、存储机制、读写接口、学习方式等。",
+      "learning_objective": "能产出自己的分类体系，将已学技术（NTM、RAG、A-MEM等）放入框架中，并指出分类标准。",
+      "difficulty": "advanced",
+      "depth": "standard",
+      "stage_id": "stage-3",
+      "stage": "",
+      "sequence": 1,
+      "prerequisite_ids": [
+        "memory-dimensions",
+        "long-term-memory-rag"
+      ],
+      "capability_gain": "获得设计分类学的能力，能对新出现的记忆方法进行系统定位。",
+      "deliverable": "智能体记忆分类体系图（含维度和实例）",
+      "assessment": "能根据分类体系评价一篇新论文（如MemGPT）属于哪个类别，并解释分类依据。",
+      "rationale": "用户的核心目标之一是建立分类体系，此主题是直接产物，需综合前序知识。",
+      "estimated_minutes": 210,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "",
+        "previous_topic_title": "",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    },
+    {
+      "id": "paper-evolution",
+      "title": "论文演进脉络梳理",
+      "type": "core",
+      "description": "整理从NTM/DNC到MANN/Transformer记忆再到Agentic Memory（A-MEM、MemGPT）的演进路线，标注关键论文和影响力。",
+      "learning_objective": "能绘制一条从2014 NTM到2025 Agentic Memory的演进时间线，并解释每个节点的贡献与转折。",
+      "difficulty": "advanced",
+      "depth": "standard",
+      "stage_id": "stage-3",
+      "stage": "",
+      "sequence": 2,
+      "prerequisite_ids": [
+        "mann-basics",
+        "working-memory",
+        "long-term-memory-rag"
+      ],
+      "capability_gain": "具备学术脉络洞察力，能识别研究趋势和空白。",
+      "deliverable": "论文演进时间线（含论文列表与影响分析）",
+      "assessment": "能向同行解释为什么Agentic Memory是演进的新阶段，以及它解决了之前何问题。",
+      "rationale": "论文演进是用户的另一个核心目标，需建立在坚实的技术理解之上。",
+      "estimated_minutes": 210,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "",
+        "previous_topic_title": "",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    },
+    {
+      "id": "reproduce-manntm",
+      "title": "经典记忆模型复现",
+      "type": "core",
+      "description": "使用PyTorch复现一个简化版NTM或MANN，在Copy Task或Repeat Copy任务上验证学习能力。",
+      "learning_objective": "能独立实现记忆增强网络的训练与推理，调试读写机制。",
+      "difficulty": "advanced",
+      "depth": "deep",
+      "stage_id": "stage-4",
+      "stage": "",
+      "sequence": 1,
+      "prerequisite_ids": [
+        "mann-basics",
+        "paper-evolution"
+      ],
+      "capability_gain": "获得从论文到代码的转化能力，能调试复杂内存寻址算法。",
+      "deliverable": "可运行的NTM/MANN代码仓库（含实验记录）",
+      "assessment": "模型能在Copy Task上达到论文报告的性能（误差<5%）。",
+      "rationale": "实践验证理论，加深对记忆机制的理解，并为后续修改扩展打基础。",
+      "estimated_minutes": 300,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "",
+        "previous_topic_title": "",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    },
+    {
+      "id": "modern-memory-practice",
+      "title": "现代记忆架构实践",
+      "type": "extension",
+      "description": "基于开源框架（如LangChain、MemGPT、A-MEM）搭建一个带长期记忆的智能体，实现状态持久化与检索。",
+      "learning_objective": "能部署一个具有长期记忆的对话智能体，并评估不同记忆策略的效果。",
+      "difficulty": "advanced",
+      "depth": "standard",
+      "stage_id": "stage-4",
+      "stage": "",
+      "sequence": 2,
+      "prerequisite_ids": [
+        "reproduce-manntm",
+        "long-term-memory-rag"
+      ],
+      "capability_gain": "掌握实用记忆系统搭建技能，能对工业级记忆方案进行性能调优。",
+      "deliverable": "带长期记忆的智能体原型（含对比实验报告）",
+      "assessment": "系统能在连续对话中正确回忆前几轮的信息，且记忆精度>85%。",
+      "rationale": "从学术到应用，体验现代记忆架构的设计取舍，为未来工作打基础。",
+      "estimated_minutes": 300,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "",
+        "previous_topic_title": "",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    },
+    {
+      "id": "synthesis-and-outlook",
+      "title": "综合分析与研究方向",
+      "type": "core",
+      "description": "综合分类体系与演进脉络，撰写一份智能体记忆方法综述摘要，并指出未来方向（持续学习、分布式记忆、神经符号融合等）。",
+      "learning_objective": "能撰写有深度、有分类框架的综述短文，并提出至少2个有可行性的研究展望。",
+      "difficulty": "advanced",
+      "depth": "standard",
+      "stage_id": "stage-5",
+      "stage": "",
+      "sequence": 1,
+      "prerequisite_ids": [
+        "memory-taxonomy",
+        "paper-evolution",
+        "reproduce-manntm"
+      ],
+      "capability_gain": "具备独立综述和研究选题的能力，能批判性分析当前局限。",
+      "deliverable": "综述框架草稿（含分类体系应用与研究方向）",
+      "assessment": "综述被同伴审核认为逻辑清晰、覆盖全面、有独到见解。",
+      "rationale": "这是路径的最终产出，整合所有前期能力，达到用户目标。",
+      "estimated_minutes": 240,
+      "replan": {
+        "source": "ai_replan",
+        "previous_topic_id": "",
+        "previous_topic_title": "",
+        "createdAtISO": "2026-07-06T04:49:24.674Z"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "memory-foundations",
+      "to": "memory-dimensions",
+      "type": "prerequisite"
+    },
+    {
+      "from": "memory-foundations",
+      "to": "mann-basics",
+      "type": "prerequisite"
+    },
+    {
+      "from": "mann-basics",
+      "to": "working-memory",
+      "type": "prerequisite"
+    },
+    {
+      "from": "working-memory",
+      "to": "long-term-memory-rag",
+      "type": "prerequisite"
+    },
+    {
+      "from": "memory-dimensions",
+      "to": "memory-taxonomy",
+      "type": "prerequisite"
+    },
+    {
+      "from": "long-term-memory-rag",
+      "to": "memory-taxonomy",
+      "type": "prerequisite"
+    },
+    {
+      "from": "mann-basics",
+      "to": "paper-evolution",
+      "type": "prerequisite"
+    },
+    {
+      "from": "working-memory",
+      "to": "paper-evolution",
+      "type": "prerequisite"
+    },
+    {
+      "from": "long-term-memory-rag",
+      "to": "paper-evolution",
+      "type": "prerequisite"
+    },
+    {
+      "from": "mann-basics",
+      "to": "reproduce-manntm",
+      "type": "prerequisite"
+    },
+    {
+      "from": "paper-evolution",
+      "to": "reproduce-manntm",
+      "type": "prerequisite"
+    },
+    {
+      "from": "reproduce-manntm",
+      "to": "modern-memory-practice",
+      "type": "prerequisite"
+    },
+    {
+      "from": "long-term-memory-rag",
+      "to": "modern-memory-practice",
+      "type": "prerequisite"
+    },
+    {
+      "from": "memory-taxonomy",
+      "to": "synthesis-and-outlook",
+      "type": "prerequisite"
+    },
+    {
+      "from": "paper-evolution",
+      "to": "synthesis-and-outlook",
+      "type": "prerequisite"
+    },
+    {
+      "from": "reproduce-manntm",
+      "to": "synthesis-and-outlook",
+      "type": "prerequisite"
+    },
+    {
+      "from": "memory-foundations",
+      "to": "memory-dimensions",
+      "type": "includes"
+    },
+    {
+      "from": "paper-evolution",
+      "to": "synthesis-and-outlook",
+      "type": "extends"
+    },
+    {
+      "from": "working-memory",
+      "to": "long-term-memory-rag",
+      "type": "contrasts"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-memory-foundations",
+      "topic_id": "memory-foundations",
+      "topic": "memory-foundations",
+      "title": "阅读认知记忆类型资料并绘制概念映射图",
+      "action": "read",
+      "deliverable": "记忆概念映射图",
+      "priority": "high",
+      "depends_on": [],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    },
+    {
+      "id": "task-memory-dimensions",
+      "topic_id": "memory-dimensions",
+      "topic": "memory-dimensions",
+      "title": "比较不同维度框架并整理分析表格",
+      "action": "compare",
+      "deliverable": "记忆维度分析表格",
+      "priority": "high",
+      "depends_on": [
+        "task-memory-foundations"
+      ],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    },
+    {
+      "id": "task-mann-basics",
+      "topic_id": "mann-basics",
+      "topic": "mann-basics",
+      "title": "学习NTM/DNC论文并绘制机制图解",
+      "action": "read",
+      "deliverable": "NTM/DNC机制图解与伪代码",
+      "priority": "high",
+      "depends_on": [
+        "task-memory-foundations"
+      ],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    },
+    {
+      "id": "task-working-memory",
+      "topic_id": "working-memory",
+      "topic": "working-memory",
+      "title": "对比工作记忆机制并撰写笔记",
+      "action": "compare",
+      "deliverable": "工作记忆机制对比笔记",
+      "priority": "high",
+      "depends_on": [
+        "task-mann-basics"
+      ],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    },
+    {
+      "id": "task-long-term-memory-rag",
+      "topic_id": "long-term-memory-rag",
+      "topic": "long-term-memory-rag",
+      "title": "阅读LTM和RAG资料并撰写对比报告",
+      "action": "compare",
+      "deliverable": "RAG vs LTM对比报告",
+      "priority": "high",
+      "depends_on": [
+        "task-working-memory"
+      ],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    },
+    {
+      "id": "task-memory-taxonomy",
+      "topic_id": "memory-taxonomy",
+      "topic": "memory-taxonomy",
+      "title": "构建分类体系并绘制体系图",
+      "action": "synthesize",
+      "deliverable": "智能体记忆分类体系图",
+      "priority": "high",
+      "depends_on": [
+        "task-memory-dimensions",
+        "task-long-term-memory-rag"
+      ],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    },
+    {
+      "id": "task-paper-evolution",
+      "topic_id": "paper-evolution",
+      "topic": "paper-evolution",
+      "title": "整理论文演进时间线",
+      "action": "synthesize",
+      "deliverable": "论文演进时间线",
+      "priority": "high",
+      "depends_on": [
+        "task-mann-basics",
+        "task-working-memory",
+        "task-long-term-memory-rag"
+      ],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    },
+    {
+      "id": "task-reproduce-manntm",
+      "topic_id": "reproduce-manntm",
+      "topic": "reproduce-manntm",
+      "title": "复现NTM/MANN并运行实验",
+      "action": "practice",
+      "deliverable": "可运行的代码仓库",
+      "priority": "high",
+      "depends_on": [
+        "task-mann-basics",
+        "task-paper-evolution"
+      ],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    },
+    {
+      "id": "task-modern-memory-practice",
+      "topic_id": "modern-memory-practice",
+      "topic": "modern-memory-practice",
+      "title": "搭建带记忆智能体并评估",
+      "action": "practice",
+      "deliverable": "带长期记忆的智能体原型",
+      "priority": "medium",
+      "depends_on": [
+        "task-reproduce-manntm",
+        "task-long-term-memory-rag"
+      ],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    },
+    {
+      "id": "task-synthesis-and-outlook",
+      "topic_id": "synthesis-and-outlook",
+      "topic": "synthesis-and-outlook",
+      "title": "撰写综述框架和展望",
+      "action": "synthesize",
+      "deliverable": "综述框架草稿",
+      "priority": "high",
+      "depends_on": [
+        "task-memory-taxonomy",
+        "task-paper-evolution",
+        "task-reproduce-manntm"
+      ],
+      "createdAtISO": "2026-07-06T04:49:24.674Z"
+    }
+  ],
+  "assumptions": [
+    "用户当前为intermediate水平，已掌握基础概念（如工作记忆机制）。",
+    "目标深度为systematic，意味着需系统性地覆盖论文演进路径和分类体系，而非快速入门或工程实现。",
+    "时间预算28小时，可容纳约8-12个主题，每个主题约2-3小时。",
+    "用户可能希望保留现有项目中的同名Topic以继承已有卡片和检索画像，但需重新组织依赖关系。",
+    "用户强调‘论文演进’，因此需包含经典和近期的关键论文，并以演化视角组织。"
+  ],
+  "warnings": [
+    "部分检索来源为博客或预印本，权威性需交叉验证。",
+    "某些前沿技术（如A-MEM）可能快速更新，注意时效性。",
+    "复现环节需较强编程能力，如基础不足可延长该部分时间。"
+  ],
+  "path_design_rationale": "路径从心理学认知隐喻和维度框架起步（Stage1），为中级用户补齐概念基础；然后深入核心机制NTM、工作记忆和LTM/RAG（Stage2），建立技术视野；接着在Stage3构建分类体系和梳理演进脉络，直接响应两大目标；Stage4通过复现和实践巩固理论，实现能力跃迁；最后在Stage5综合撰写综述框架，达成系统性深度。每个阶段都以前一阶段为入口，能力逐级累加，最终产出分类体系和演进分析。",
+  "path_design_points": [
+    "以认知心理学作为分类体系的锚点，确保理论根基而非单纯罗列技术。",
+    "将RAG与长期记忆明确对立比较，避免概念混淆，并引入A-MEM作为新一代方案。",
+    "复现环节选择NTM/MANN而非更复杂的模型，平衡复现可行性与核心机制的掌握。",
+    "综合节点paper-evolution和synthesis-and-outlook强制要求多个前置，确保跨界整合。",
+    "限制topic数为10，每个约2-3小时，匹配28小时总预算，避免过度扩展。"
+  ],
+  "ai_interactions": [
+    {
+      "role": "user",
+      "stage": "project_request",
+      "createdAtISO": "2026-07-06T04:48:52.053Z",
+      "content": {
+        "goal": "建立智能体记忆方法的论文演进与分类体系\n\n这是对一个已有学习项目的重新规划。请按新的目标重构 Topic Map、任务和关系，而不是简单追加。需要参考但不受限于当前项目：\n{\n  \"project\": {\n    \"title\": \"智能体记忆方法论文演进与分类体系\",\n    \"goal\": \"建立智能体记忆方法的论文演进与分类体系\",\n    \"domain\": \"智能体记忆方法\",\n    \"currentLevel\": \"intermediate\",\n    \"targetLevel\": \"advanced\",\n    \"tags\": [\n      \"论文演进\",\n      \"分类体系\",\n      \"记忆方法\"\n    ]\n  },\n  \"current_topics\": [\n    {\n      \"id\": \"cognitive-memory-basics\",\n      \"title\": \"认知记忆基础\",\n      \"type\": \"prerequisite\",\n      \"learning_objective\": \"理解人类记忆分类及其与AI记忆的映射。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"mann-basics\",\n      \"title\": \"记忆增强神经网络（MANN）基础\",\n      \"type\": \"prerequisite\",\n      \"learning_objective\": \"掌握MANN核心机制和经典论文。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"working-memory\",\n      \"title\": \"工作记忆机制\",\n      \"type\": \"core\",\n      \"learning_objective\": \"区分工作记忆与上下文，理解其在智能体中的实现。\",\n      \"completed\": true,\n      \"has_card\": true,\n      \"has_search_profile\": true\n    },\n    {\n      \"id\": \"long-term-memory\",\n      \"title\": \"长期记忆机制\",\n      \"type\": \"core\",\n      \"learning_objective\": \"理解长期记忆的分类及其在智能体中的应用。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"retrieval-rag\",\n      \"title\": \"记忆检索与RAG\",\n      \"type\": \"core\",\n      \"learning_objective\": \"掌握RAG在智能体记忆中的角色和实现方式。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"memory-consolidation\",\n      \"title\": \"记忆整合（Consolidation）\",\n      \"type\": \"core\",\n      \"learning_objective\": \"理解智能体如何从交互中提炼经验并整合。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"benchmark-tools\",\n      \"title\": \"评估基准与工具\",\n      \"type\": \"core\",\n      \"learning_objective\": \"掌握现有基准设计，为分类体系提供实证支撑。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"external-memory-agents\",\n      \"title\": \"外部记忆Agent\",\n      \"type\": \"extension\",\n      \"learning_objective\": \"了解外部记忆系统的设计原理和分类。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"a-mem\",\n      \"title\": \"A-Mem记忆系统\",\n      \"type\": \"extension\",\n      \"learning_objective\": \"分析A-Mem如何组织记忆网络。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"evolution-framework\",\n      \"title\": \"记忆演化框架\",\n      \"type\": \"extension\",\n      \"learning_objective\": \"理解智能体记忆从低级到高级的演进路径。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"application-tool-memory\",\n      \"title\": \"应用：工具使用与记忆\",\n      \"type\": \"extension\",\n      \"learning_objective\": \"了解工具使用场景中的记忆挑战与方案。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    },\n    {\n      \"id\": \"taxonomy-synthesis\",\n      \"title\": \"综合分类体系构建\",\n      \"type\": \"core\",\n      \"learning_objective\": \"产出个人分类框架和演进地图。\",\n      \"completed\": false,\n      \"has_card\": false,\n      \"has_search_profile\": false\n    }\n  ],\n  \"current_task_count\": 12,\n  \"preserved_assets\": {\n    \"topic_cards\": [\n      \"工作记忆机制\"\n    ],\n    \"papers\": 3\n  }\n}\n\n要求：新的路径应自洽、有清晰前置关系；如果已有 Topic 仍然重要，可以保留同名或相近 Topic，以便系统继承已生成卡片和检索画像。",
+        "current_level": "intermediate",
+        "target_depth": "systematic",
+        "time_budget": "28 小时",
+        "output_preference": "topic_map_tasks_cards"
+      }
+    },
+    {
+      "role": "assistant",
+      "stage": "intent_analysis",
+      "createdAtISO": "2026-07-06T04:48:52.053Z",
+      "content": {
+        "intent": {
+          "domain": "智能体记忆方法",
+          "goal": "建立智能体记忆方法的论文演进与分类体系",
+          "current_level": "intermediate",
+          "target_level": "advanced",
+          "target_depth": "systematic",
+          "time_budget": "28 小时",
+          "focus": [
+            "论文演进",
+            "分类体系"
+          ],
+          "language": "zh-CN",
+          "needs_clarification": false,
+          "clarifying_questions": []
+        },
+        "search_queries": [
+          {
+            "query": "survey memory mechanisms in intelligent agents taxonomy",
+            "purpose": "overview"
+          },
+          {
+            "query": "Memory-Augmented Neural Networks survey 2023",
+            "purpose": "foundations"
+          },
+          {
+            "query": "agent memory architecture recent advances 2024",
+            "purpose": "recent"
+          },
+          {
+            "query": "taxonomy classification of memory in AI agents",
+            "purpose": "methods"
+          },
+          {
+            "query": "RAG for agent memory long-term memory integration",
+            "purpose": "applications"
+          }
+        ],
+        "assumptions": [
+          "用户当前为intermediate水平，已掌握基础概念（如工作记忆机制）。",
+          "目标深度为systematic，意味着需系统性地覆盖论文演进路径和分类体系，而非快速入门或工程实现。",
+          "时间预算28小时，可容纳约8-12个主题，每个主题约2-3小时。",
+          "用户可能希望保留现有项目中的同名Topic以继承已有卡片和检索画像，但需重新组织依赖关系。",
+          "用户强调‘论文演进’，因此需包含经典和近期的关键论文，并以演化视角组织。"
+        ]
+      }
+    },
+    {
+      "role": "tool",
+      "stage": "web_retrieval",
+      "createdAtISO": "2026-07-06T04:48:52.053Z",
+      "content": {
+        "queries": [
+          {
+            "query": "survey memory mechanisms in intelligent agents taxonomy",
+            "purpose": "overview"
+          },
+          {
+            "query": "Memory-Augmented Neural Networks survey 2023",
+            "purpose": "foundations"
+          },
+          {
+            "query": "agent memory architecture recent advances 2024",
+            "purpose": "recent"
+          },
+          {
+            "query": "taxonomy classification of memory in AI agents",
+            "purpose": "methods"
+          },
+          {
+            "query": "RAG for agent memory long-term memory integration",
+            "purpose": "applications"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications",
+            "url": "https://arxiv.org/html/2312.06141v2",
+            "summary": "# Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications. It covers different memory types, like sensory, short-term, and long-term memory, linking psychological theories with AI applications. The study investigates advanced architectures such as Hopfield Networks, Neural Turing Machines, Correlation Matrix Memories, Memformer, and Neural Attention Memory, explaining how they work and where they excel. It dives into real-world uses of MANNs across Natural Language Processing, Computer Vision, Multimodal Learning, and Retrieval Models, showing how memory boosters enhance accuracy, efficiency, and reliability in AI tasks. Memory-augmented neural networks have emerged",
+            "score": 0.9125066,
+            "query": "Memory-Augmented Neural Networks survey 2023"
+          },
+          {
+            "title": "Compare long-term memory with Retrieval-Augmented Generation - Amazon Bedrock AgentCore",
+            "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory-ltm-rag.html",
+            "summary": "Long-term memory in Amazon Bedrock AgentCore Memory serves as persistent storage for session-specific context, enabling agents to maintain continuity and personalization across interactions. This memory type is ideal for tracking who the user is, what has happened in previous sessions, and maintaining state across multi-step workflows. Retrieval-Augmented Generation (RAG) complements long-term memory by providing access to authoritative, current information from large-scale repositories. One option for integrating RAG into your agent is to use an Amazon Bedrock Knowledge Base. The key distinction lies in their complementary roles: long-term memory handles personal context and session continu",
+            "score": 0.90289277,
+            "query": "RAG for agent memory long-term memory integration"
+          },
+          {
+            "title": "[2312.06141] Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications",
+            "url": "https://arxiv.org/abs/2312.06141",
+            "summary": "# Computer Science > Artificial Intelligence. # Title:Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications. | Subjects: | Artificial Intelligence (cs.AI) |. | Cite as: | arXiv:2312.06141 [cs.AI] |. |  | (or  arXiv:2312.06141v2 [cs.AI] for this version) |. |  |  Focus to learn more  arXiv-issued DOI via DataCite |. ## Submission history. ## Access Paper:. ### Current browse context:. ## BibTeX formatted citation. # Bibliographic and Citation Tools. # Code, Data and Media Associated with this Article. # Recommenders and Search Tools. # arXivLabs: experimental projects with community collaborators. arXivLabs is a framework that allows collaborators to develop and sh",
+            "score": 0.8286204,
+            "query": "Memory-Augmented Neural Networks survey 2023"
+          },
+          {
+            "title": "[PDF] Meta-Learning with Memory-Augmented Neural Networks",
+            "url": "https://www.cs.utexas.edu/~yukez/cs391r_fall2023/slides/pre_10-12_Amritha.pdf",
+            "summary": "Source: Fortune.com CS391R: Robot Learning (Fall 2023) 4 Motivation ● The proposed memory-augmented neural network demonstrates the ability to rapidly assimilate new data and make accurate predictions after only a few samples, potentially overcoming the challenges of one-shot learning. CS391R: Robot Learning (Fall 2023) 5 Problem Setting ● Objective: Develop memory-augmented neural networks for meta-learning, enabling rapid adaptation to new tasks. ● Test on never-seen classes Source: Meta-Learning with Memory-Augmented Neural Networks (Supplementary Material) CS391R: Robot Learning (Fall 2023) 17 Experimental Results ● Machine v.s. Human CS391R: Robot Learning (Fall 2023) 18 Class Represent",
+            "score": 0.81025416,
+            "query": "Memory-Augmented Neural Networks survey 2023"
+          },
+          {
+            "title": "Why AI Agents Need Long-Term Memory, Not Retrieval - XTrace",
+            "url": "https://xtrace.ai/blog/rag-vs-long-term-memory-ai-agents",
+            "summary": "# Beyond RAG: Why AI Agents Need Long-Term Memory, Not Retrieval. RAG is great for reading a library, but it can’t write an autobiography. **Definition | RAG (Retrieval-Augmented Generation):** A technique for connecting a language model to an external knowledge source so it can answer questions using information it wasn't trained on. **Definition | Agentic Memory**: A read-write system that tracks the evolving state of a user or workflow: preferences, decisions, corrections, and history. **Definition | Stateful Agent Architecture:** A system design where an AI agent maintains and updates what is currently true (such as preferences, tasks, and decisions) over time, rather than relying solely",
+            "score": 0.78413767,
+            "query": "RAG for agent memory long-term memory integration"
+          },
+          {
+            "title": "RAG Is Not Agent Memory | Letta",
+            "url": "https://www.letta.com/blog/rag-vs-agent-memory",
+            "summary": "# RAG Is Not Agent Memory. RAG Is Not Agent Memory artwork. RAG (“retrieval augmented generation”) is currently the go-to solution whenever we need to connect LLMs to external sources of information. RAG is even used as a form of memory for conversational agents, by retrieving old messages that are semantically similar to the most recent message. Although RAG provides a way to connect LLMs and agents to more data than what can fit into context, it doesn’t come without its limitations and risks. Even if you’re confident your LLM has the information users need in its weights, you may still want to connect it to external data to minimize the chances of hallucination. For example, if you want yo",
+            "score": 0.7732339,
+            "query": "RAG for agent memory long-term memory integration"
+          },
+          {
+            "title": "From Storage to Experience: A Survey on the Evolution of LLM ...",
+            "url": "https://www.preprints.org/manuscript/202601.0618",
+            "summary": "# From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms. To bridge this gap, this survey proposes a novel evolutionary framework for LLM agent memory mechanisms, formalizing the development process into three stages: Storage (trajectory preservation), Reflection (trajectory refinement), and Experience (trajectory abstraction). We first formally define these three stages before analyzing the three core drivers of this evolution: the necessity for long-range consistency, the challenges in dynamic environments, and the ultimate goal of continual learning. By mitigating this deficiency, memory mechanisms underpin the robust operation of LLM-based agents and pave th",
+            "score": 0.769306,
+            "query": "survey memory mechanisms in intelligent agents taxonomy"
+          },
+          {
+            "title": "Survey on Memory Mechanisms in LLM Agents | PDF | Memory | Evaluation",
+            "url": "https://www.scribd.com/document/870458498/2404-13501v1",
+            "summary": "# Survey on Memory Mechanisms in LLM Agents. ## Uploaded by. AI-enhanced title and description. This document presents a comprehensive survey on the memory mechanisms of large language model (LLM) based agents, highlighting their importance in enabling self-evolving capabilities for real-world problem-solving. It reviews existing memory designs, evaluates their effectiveness, and discusses various applications where memory plays a crucial role. Additionally, the paper identifies limitations in current research and suggests future directions for enhancing memory in LLM-based agents. ## Share this document. ## Footer menu. ## Support. ## Legal. ## Social. ## Get our free apps. Scribd - Downloa",
+            "score": 0.767429,
+            "query": "survey memory mechanisms in intelligent agents taxonomy"
+          },
+          {
+            "title": "What Is AI Agent Memory? | IBM",
+            "url": "https://www.ibm.com/think/topics/ai-agent-memory",
+            "summary": "*   [Welcome](https://www.ibm.com/think/ai-agents#605511093). *   [Overview](https://www.ibm.com/think/topics/ai-agents#7281535). *   [What is agentic AI?](https://www.ibm.com/think/topics/agentic-ai#2095054954). *   [Overview](https://www.ibm.com/think/topics/ai-agent-development#1083937704). *   [Building AI agents](https://www.ibm.com/think/topics/how-to-build-an-ai-agent#1083937709). *   [Overview](https://www.ibm.com/think/topics/ai-agent-types#72820454). *   [Overview](https://www.ibm.com/think/topics/components-of-ai-agents#498277090). *   [Communication](https://www.ibm.com/think/topics/ai-agent-communication#498277088). *   [Learning](https://www.ibm.com/think/topics/ai-agent-learni",
+            "score": 0.735737,
+            "query": "taxonomy classification of memory in AI agents"
+          },
+          {
+            "title": "Memory in LLM-based Multi-agent Systems: Mechanisms, Challenges, and Collective Intelligence",
+            "url": "https://www.techrxiv.org/doi/10.36227/techrxiv.176539617.79044553",
+            "summary": "To learn more, view the following link: Privacy Policy. We are currently preparing a transition to a new platform. They should not be regarded as conclusive, guide clinical practice/health-related behavior, or be reported in the media as established information. # Memory in LLM-based Multi-agent Systems: Mechanisms, Challenges, and Collective Intelligence. Authors: Shanglin Wu0009-0005-7550-2851shanglin.wu@emory.edu and Kai ShuAuthors Info & Affiliations. While LLM-based single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review. Our survey reveals that memory in LLM-MAS is not a trivial extension of single-agent",
+            "score": 0.7171114,
+            "query": "survey memory mechanisms in intelligent agents taxonomy"
+          },
+          {
+            "title": "AI Agent Memory 2026: Progress Benchmark Report ...",
+            "url": "https://mem0.ai/blog/state-of-ai-agent-memory-2026",
+            "summary": "Graph memory in AI agents was largely experimental in 2024. By 2026, the production pattern will have changed. The important shift is not “every",
+            "score": 0.7116118,
+            "query": "agent memory architecture recent advances 2024"
+          },
+          {
+            "title": "Making Sense of Memory in AI Agents – Leonie Monigatti",
+            "url": "https://www.leoniemonigatti.com/blog/memory-in-ai-agents.html",
+            "summary": "Study notes on agent memory management: How agents remember, recall, and (struggle to) forget information. I’ve been catching up on the topic of **memory management for AI agents** recently and was overwhelmed by the amount of new terminology and concepts. Memory in AI agents is the ability to remember and recall important information across multiple user interactions. Therefore, to enable an LLM agent to recall what was said earlier in this conversation or in a previous session, developers must provide it with access to past interactions from the current and past conversations. * **Out-of-context memory (Long-term memory)** refers to the information stored *in external storage*, such as a (",
+            "score": 0.65966886,
+            "query": "taxonomy classification of memory in AI agents"
+          },
+          {
+            "title": "The Four Types of Memory Every AI Agent Needs",
+            "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo",
+            "summary": "The Four Types of Memory Every AI Agent Needs\nIBM Technology\n1730000 subscribers\n2769 likes\n87563 views\n26 May 2026\nLearn more about AI Agents here → https://ibm.biz/~OSlmklt3a\n\nAI agents remember in more than one way. Martin Keen explains the four types of memory AI agents use, from context windows to learned experience. See how working, semantic, procedural, and episodic memory power real agentic systems.\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~RcPTLwx76\n\n#aiagents #aimemory #contextwindow #aiarchitecture\n97 comments\n",
+            "score": 0.64773196,
+            "query": "taxonomy classification of memory in AI agents"
+          },
+          {
+            "title": "A-MEM: Agentic Memory for LLM Agents",
+            "url": "https://arxiv.org/pdf/2502.12110",
+            "summary": "by W Xu · 2025 · Cited by 852 — Our system introduces an agentic memory architecture that enables autonomous and flexible memory management for LLM agents. For each new memory,",
+            "score": 0.5444871,
+            "query": "agent memory architecture recent advances 2024"
+          },
+          {
+            "title": "The Architecture of Memory: How AI Agents Remember ...",
+            "url": "https://medium.com/ai-simplified-in-plain-english/the-architecture-of-memory-how-ai-agents-remember-forget-and-learn-4cd040420927",
+            "summary": "The latest research as of March 2026 points to five directions that will define the next 18 months of memory system development: RL-driven",
+            "score": 0.3838728,
+            "query": "agent memory architecture recent advances 2024"
+          }
+        ],
+        "failedQueries": []
+      }
+    },
+    {
+      "role": "assistant",
+      "stage": "project_plan",
+      "createdAtISO": "2026-07-06T04:48:52.053Z",
+      "content": {
+        "project": {
+          "title": "智能体记忆方法：论文演进与分类体系",
+          "domain": "智能体记忆方法",
+          "goal": "建立智能体记忆方法的论文演进与分类体系",
+          "current_level": "intermediate",
+          "target_level": "advanced",
+          "focus": [
+            "论文演进",
+            "分类体系"
+          ],
+          "estimated_hours": 28,
+          "retrieval_status": "executed"
+        },
+        "topics": [
+          {
+            "id": "memory-foundations",
+            "title": "记忆基础与认知隐喻",
+            "type": "prerequisite",
+            "description": "从心理学认知理论出发理解记忆基本类型（感觉、短期、长期、程序性、情景性等），并映射到AI中的记忆概念。",
+            "learning_objective": "能够将认知记忆概念与AI记忆组件一一对应，解释为何AI需要多种记忆类型。",
+            "difficulty": "beginner",
+            "depth": "overview",
+            "stage_id": "stage-1",
+            "sequence": 1,
+            "prerequisite_ids": [],
+            "capability_gain": "建立认知-计算双重语言，能阅读认知类论文并复用其术语。",
+            "deliverable": "记忆概念映射图（认知→AI）",
+            "assessment": "能口头解释工作记忆如何对应Transformer的上下文窗口，并指出区别。",
+            "rationale": "任何智能体记忆分类体系都依赖于认知隐喻，此阶段建立共同参照系可避免后续术语混淆。",
+            "estimated_minutes": 150,
+            "source_urls": [
+              "https://www.ibm.com/think/topics/ai-agent-memory",
+              "https://arxiv.org/abs/2312.06141"
+            ]
+          },
+          {
+            "id": "memory-dimensions",
+            "title": "记忆维度与分类框架",
+            "type": "prerequisite",
+            "description": "从持久性、容量、读写方式、寻址机制、可学习性等维度建立记忆分类的坐标轴，为后续分类体系提供分析框架。",
+            "learning_objective": "能列出5个以上记忆维度，并针对每个维度对比不同记忆模型的差异。",
+            "difficulty": "beginner",
+            "depth": "standard",
+            "stage_id": "stage-1",
+            "sequence": 2,
+            "prerequisite_ids": [
+              "memory-foundations"
+            ],
+            "capability_gain": "掌握系统化分类的视角，能独立评估新记忆模型在各维度上的位置。",
+            "deliverable": "记忆维度分析表格（含维度定义与对比）",
+            "assessment": "给定一个新的记忆机制描述（如A-MEM），能用维度框架快速给出分类评价。",
+            "rationale": "分类体系需要分析工具，此topic提供工具本身，使后续分类有标准尺子。",
+            "estimated_minutes": 120,
+            "source_urls": [
+              "https://www.leoniemonigatti.com/blog/memory-in-ai-agents.html",
+              "https://mem0.ai/blog/state-of-ai-agent-memory-2026"
+            ]
+          },
+          {
+            "id": "mann-basics",
+            "title": "记忆增强神经网络基础",
+            "type": "core",
+            "description": "系统学习NTM、DNC、MANN等经典记忆增强网络的设计思想、读写头和寻址机制。",
+            "learning_objective": "能解释NTM的LSTM控制器+外部矩阵的工作原理，以及DNC的改进之处。",
+            "difficulty": "intermediate",
+            "depth": "standard",
+            "stage_id": "stage-2",
+            "sequence": 1,
+            "prerequisite_ids": [
+              "memory-foundations"
+            ],
+            "capability_gain": "理解显式记忆模块与传统RNN/Transformer相融合的范式。",
+            "deliverable": "NTM/DNC机制图解与伪代码",
+            "assessment": "能实现NTM的寻址（Interpolation、Shift、Sharpening）在纸上推导。",
+            "rationale": "这些是记忆增强网络的基石，几乎所有后续工作都受其影响，是论文演进的重要起点。",
+            "estimated_minutes": 180,
+            "source_urls": [
+              "https://arxiv.org/abs/2312.06141",
+              "https://www.cs.utexas.edu/~yukez/cs391r_fall2023/slides/pre_10-12_Amritha.pdf"
+            ]
+          },
+          {
+            "id": "working-memory",
+            "title": "工作记忆与Transformer记忆",
+            "type": "core",
+            "description": "探索Transformer如何实现工作记忆（注意力上下文窗口、Compressive Transformer、Memformer等），并与NTM对比。",
+            "learning_objective": "能分析Transformer注意力机制作为工作记忆的优缺点，理解压缩记忆设计的动机。",
+            "difficulty": "intermediate",
+            "depth": "standard",
+            "stage_id": "stage-2",
+            "sequence": 2,
+            "prerequisite_ids": [
+              "mann-basics"
+            ],
+            "capability_gain": "将注意力机制重新理解为工作记忆，打通记忆增强和Transformer两条线。",
+            "deliverable": "工作记忆机制对比笔记（NTM vs Transformer vs Memformer）",
+            "assessment": "能解释为什么Compressive Transformer需要压缩操作，并分析其与NTM中的记忆复用有何异同。",
+            "rationale": "工作记忆是智能体在线交互的核心，Transformer是当前主流架构，必须衔接两者。",
+            "estimated_minutes": 180,
+            "source_urls": [
+              "https://arxiv.org/html/2312.06141v2",
+              "https://www.letta.com/blog/rag-vs-agent-memory"
+            ]
+          },
+          {
+            "id": "long-term-memory-rag",
+            "title": "长期记忆与检索增强生成",
+            "type": "core",
+            "description": "深入了解长期记忆的持久化方式、检索增强生成（RAG）的原理与变体，以及RAG与原生记忆的边界。",
+            "learning_objective": "能鉴别LTM与RAG的区别与联系，并设计一个简单的RAG系统。",
+            "difficulty": "intermediate",
+            "depth": "standard",
+            "stage_id": "stage-2",
+            "sequence": 3,
+            "prerequisite_ids": [
+              "working-memory"
+            ],
+            "capability_gain": "掌握长期记忆的核心技术栈，能够评估不同检索策略对记忆质量的影响。",
+            "deliverable": "RAG vs LTM对比报告（含优劣分析与适用场景）",
+            "assessment": "能解释为什么RAG不是真正的智能体记忆，并给出替代方案（如A-MEM）的改进方向。",
+            "rationale": "长期记忆是智能体持续学习的基础，RAG是当前最常用但常被误用的技术，需厘清。",
+            "estimated_minutes": 180,
+            "source_urls": [
+              "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory-ltm-rag.html",
+              "https://xtrace.ai/blog/rag-vs-long-term-memory-ai-agents"
+            ]
+          },
+          {
+            "id": "memory-taxonomy",
+            "title": "智能体记忆分类体系构建",
+            "type": "core",
+            "description": "综合前序维度与具体技术，构建一个多维度、层次化的智能体记忆分类体系，包括认知类型、存储机制、读写接口、学习方式等。",
+            "learning_objective": "能产出自己的分类体系，将已学技术（NTM、RAG、A-MEM等）放入框架中，并指出分类标准。",
+            "difficulty": "advanced",
+            "depth": "standard",
+            "stage_id": "stage-3",
+            "sequence": 1,
+            "prerequisite_ids": [
+              "memory-dimensions",
+              "long-term-memory-rag"
+            ],
+            "capability_gain": "获得设计分类学的能力，能对新出现的记忆方法进行系统定位。",
+            "deliverable": "智能体记忆分类体系图（含维度和实例）",
+            "assessment": "能根据分类体系评价一篇新论文（如MemGPT）属于哪个类别，并解释分类依据。",
+            "rationale": "用户的核心目标之一是建立分类体系，此主题是直接产物，需综合前序知识。",
+            "estimated_minutes": 210,
+            "source_urls": [
+              "https://www.preprints.org/manuscript/202601.0618",
+              "https://www.techrxiv.org/doi/10.36227/techrxiv.176539617.79044553"
+            ]
+          },
+          {
+            "id": "paper-evolution",
+            "title": "论文演进脉络梳理",
+            "type": "core",
+            "description": "整理从NTM/DNC到MANN/Transformer记忆再到Agentic Memory（A-MEM、MemGPT）的演进路线，标注关键论文和影响力。",
+            "learning_objective": "能绘制一条从2014 NTM到2025 Agentic Memory的演进时间线，并解释每个节点的贡献与转折。",
+            "difficulty": "advanced",
+            "depth": "standard",
+            "stage_id": "stage-3",
+            "sequence": 2,
+            "prerequisite_ids": [
+              "mann-basics",
+              "working-memory",
+              "long-term-memory-rag"
+            ],
+            "capability_gain": "具备学术脉络洞察力，能识别研究趋势和空白。",
+            "deliverable": "论文演进时间线（含论文列表与影响分析）",
+            "assessment": "能向同行解释为什么Agentic Memory是演进的新阶段，以及它解决了之前何问题。",
+            "rationale": "论文演进是用户的另一个核心目标，需建立在坚实的技术理解之上。",
+            "estimated_minutes": 210,
+            "source_urls": [
+              "https://arxiv.org/pdf/2502.12110",
+              "https://mem0.ai/blog/state-of-ai-agent-memory-2026",
+              "https://medium.com/ai-simplified-in-plain-english/the-architecture-of-memory-how-ai-agents-remember-forget-and-learn-4cd040420927"
+            ]
+          },
+          {
+            "id": "reproduce-manntm",
+            "title": "经典记忆模型复现",
+            "type": "core",
+            "description": "使用PyTorch复现一个简化版NTM或MANN，在Copy Task或Repeat Copy任务上验证学习能力。",
+            "learning_objective": "能独立实现记忆增强网络的训练与推理，调试读写机制。",
+            "difficulty": "advanced",
+            "depth": "deep",
+            "stage_id": "stage-4",
+            "sequence": 1,
+            "prerequisite_ids": [
+              "mann-basics",
+              "paper-evolution"
+            ],
+            "capability_gain": "获得从论文到代码的转化能力，能调试复杂内存寻址算法。",
+            "deliverable": "可运行的NTM/MANN代码仓库（含实验记录）",
+            "assessment": "模型能在Copy Task上达到论文报告的性能（误差<5%）。",
+            "rationale": "实践验证理论，加深对记忆机制的理解，并为后续修改扩展打基础。",
+            "estimated_minutes": 300,
+            "source_urls": [
+              "https://www.cs.utexas.edu/~yukez/cs391r_fall2023/slides/pre_10-12_Amritha.pdf"
+            ]
+          },
+          {
+            "id": "modern-memory-practice",
+            "title": "现代记忆架构实践",
+            "type": "extension",
+            "description": "基于开源框架（如LangChain、MemGPT、A-MEM）搭建一个带长期记忆的智能体，实现状态持久化与检索。",
+            "learning_objective": "能部署一个具有长期记忆的对话智能体，并评估不同记忆策略的效果。",
+            "difficulty": "advanced",
+            "depth": "standard",
+            "stage_id": "stage-4",
+            "sequence": 2,
+            "prerequisite_ids": [
+              "reproduce-manntm",
+              "long-term-memory-rag"
+            ],
+            "capability_gain": "掌握实用记忆系统搭建技能，能对工业级记忆方案进行性能调优。",
+            "deliverable": "带长期记忆的智能体原型（含对比实验报告）",
+            "assessment": "系统能在连续对话中正确回忆前几轮的信息，且记忆精度>85%。",
+            "rationale": "从学术到应用，体验现代记忆架构的设计取舍，为未来工作打基础。",
+            "estimated_minutes": 300,
+            "source_urls": [
+              "https://www.letta.com/blog/rag-vs-agent-memory",
+              "https://arxiv.org/pdf/2502.12110"
+            ]
+          },
+          {
+            "id": "synthesis-and-outlook",
+            "title": "综合分析与研究方向",
+            "type": "core",
+            "description": "综合分类体系与演进脉络，撰写一份智能体记忆方法综述摘要，并指出未来方向（持续学习、分布式记忆、神经符号融合等）。",
+            "learning_objective": "能撰写有深度、有分类框架的综述短文，并提出至少2个有可行性的研究展望。",
+            "difficulty": "advanced",
+            "depth": "standard",
+            "stage_id": "stage-5",
+            "sequence": 1,
+            "prerequisite_ids": [
+              "memory-taxonomy",
+              "paper-evolution",
+              "reproduce-manntm"
+            ],
+            "capability_gain": "具备独立综述和研究选题的能力，能批判性分析当前局限。",
+            "deliverable": "综述框架草稿（含分类体系应用与研究方向）",
+            "assessment": "综述被同伴审核认为逻辑清晰、覆盖全面、有独到见解。",
+            "rationale": "这是路径的最终产出，整合所有前期能力，达到用户目标。",
+            "estimated_minutes": 240,
+            "source_urls": [
+              "https://www.preprints.org/manuscript/202601.0618",
+              "https://www.techrxiv.org/doi/10.36227/techrxiv.176539617.79044553"
+            ]
+          }
+        ],
+        "relations": [
+          {
+            "from": "memory-foundations",
+            "to": "memory-dimensions",
+            "type": "prerequisite"
+          },
+          {
+            "from": "memory-foundations",
+            "to": "mann-basics",
+            "type": "prerequisite"
+          },
+          {
+            "from": "mann-basics",
+            "to": "working-memory",
+            "type": "prerequisite"
+          },
+          {
+            "from": "working-memory",
+            "to": "long-term-memory-rag",
+            "type": "prerequisite"
+          },
+          {
+            "from": "memory-dimensions",
+            "to": "memory-taxonomy",
+            "type": "prerequisite"
+          },
+          {
+            "from": "long-term-memory-rag",
+            "to": "memory-taxonomy",
+            "type": "prerequisite"
+          },
+          {
+            "from": "mann-basics",
+            "to": "paper-evolution",
+            "type": "prerequisite"
+          },
+          {
+            "from": "working-memory",
+            "to": "paper-evolution",
+            "type": "prerequisite"
+          },
+          {
+            "from": "long-term-memory-rag",
+            "to": "paper-evolution",
+            "type": "prerequisite"
+          },
+          {
+            "from": "mann-basics",
+            "to": "reproduce-manntm",
+            "type": "prerequisite"
+          },
+          {
+            "from": "paper-evolution",
+            "to": "reproduce-manntm",
+            "type": "prerequisite"
+          },
+          {
+            "from": "reproduce-manntm",
+            "to": "modern-memory-practice",
+            "type": "prerequisite"
+          },
+          {
+            "from": "long-term-memory-rag",
+            "to": "modern-memory-practice",
+            "type": "prerequisite"
+          },
+          {
+            "from": "memory-taxonomy",
+            "to": "synthesis-and-outlook",
+            "type": "prerequisite"
+          },
+          {
+            "from": "paper-evolution",
+            "to": "synthesis-and-outlook",
+            "type": "prerequisite"
+          },
+          {
+            "from": "reproduce-manntm",
+            "to": "synthesis-and-outlook",
+            "type": "prerequisite"
+          },
+          {
+            "from": "memory-foundations",
+            "to": "memory-dimensions",
+            "type": "includes"
+          },
+          {
+            "from": "paper-evolution",
+            "to": "synthesis-and-outlook",
+            "type": "extends"
+          },
+          {
+            "from": "working-memory",
+            "to": "long-term-memory-rag",
+            "type": "contrasts"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "task-memory-foundations",
+            "topic_id": "memory-foundations",
+            "title": "阅读认知记忆类型资料并绘制概念映射图",
+            "action": "read",
+            "deliverable": "记忆概念映射图",
+            "priority": "high",
+            "depends_on": []
+          },
+          {
+            "id": "task-memory-dimensions",
+            "topic_id": "memory-dimensions",
+            "title": "比较不同维度框架并整理分析表格",
+            "action": "compare",
+            "deliverable": "记忆维度分析表格",
+            "priority": "high",
+            "depends_on": [
+              "task-memory-foundations"
+            ]
+          },
+          {
+            "id": "task-mann-basics",
+            "topic_id": "mann-basics",
+            "title": "学习NTM/DNC论文并绘制机制图解",
+            "action": "read",
+            "deliverable": "NTM/DNC机制图解与伪代码",
+            "priority": "high",
+            "depends_on": [
+              "task-memory-foundations"
+            ]
+          },
+          {
+            "id": "task-working-memory",
+            "topic_id": "working-memory",
+            "title": "对比工作记忆机制并撰写笔记",
+            "action": "compare",
+            "deliverable": "工作记忆机制对比笔记",
+            "priority": "high",
+            "depends_on": [
+              "task-mann-basics"
+            ]
+          },
+          {
+            "id": "task-long-term-memory-rag",
+            "topic_id": "long-term-memory-rag",
+            "title": "阅读LTM和RAG资料并撰写对比报告",
+            "action": "compare",
+            "deliverable": "RAG vs LTM对比报告",
+            "priority": "high",
+            "depends_on": [
+              "task-working-memory"
+            ]
+          },
+          {
+            "id": "task-memory-taxonomy",
+            "topic_id": "memory-taxonomy",
+            "title": "构建分类体系并绘制体系图",
+            "action": "synthesize",
+            "deliverable": "智能体记忆分类体系图",
+            "priority": "high",
+            "depends_on": [
+              "task-memory-dimensions",
+              "task-long-term-memory-rag"
+            ]
+          },
+          {
+            "id": "task-paper-evolution",
+            "topic_id": "paper-evolution",
+            "title": "整理论文演进时间线",
+            "action": "synthesize",
+            "deliverable": "论文演进时间线",
+            "priority": "high",
+            "depends_on": [
+              "task-mann-basics",
+              "task-working-memory",
+              "task-long-term-memory-rag"
+            ]
+          },
+          {
+            "id": "task-reproduce-manntm",
+            "topic_id": "reproduce-manntm",
+            "title": "复现NTM/MANN并运行实验",
+            "action": "practice",
+            "deliverable": "可运行的代码仓库",
+            "priority": "high",
+            "depends_on": [
+              "task-mann-basics",
+              "task-paper-evolution"
+            ]
+          },
+          {
+            "id": "task-modern-memory-practice",
+            "topic_id": "modern-memory-practice",
+            "title": "搭建带���忆智能体并评估",
+            "action": "practice",
+            "deliverable": "带长期记忆的智能体原型",
+            "priority": "medium",
+            "depends_on": [
+              "task-reproduce-manntm",
+              "task-long-term-memory-rag"
+            ]
+          },
+          {
+            "id": "task-synthesis-and-outlook",
+            "topic_id": "synthesis-and-outlook",
+            "title": "撰写综述框架和展望",
+            "action": "synthesize",
+            "deliverable": "综述框架草稿",
+            "priority": "high",
+            "depends_on": [
+              "task-memory-taxonomy",
+              "task-paper-evolution",
+              "task-reproduce-manntm"
+            ]
+          }
+        ],
+        "warnings": [
+          "部分检索来源为博客或预印本，权威性需交叉验证。",
+          "某些前沿技术（如A-MEM）可能快速更新，注意时效性。",
+          "复现环节需较强编程能力，如基础不足可延长该部分时间。"
+        ]
+      }
+    }
+  ],
+  "replan_history": [
+    {
+      "createdAtISO": "2026-07-03T06:14:57.667Z",
+      "goal": "建立智能体记忆方法的论文演进与分类体系",
+      "previousTopicCount": 4,
+      "nextTopicCount": 12,
+      "preservedTopicAssetCount": 0
+    },
+    {
+      "createdAtISO": "2026-07-06T04:49:24.674Z",
+      "goal": "建立智能体记忆方法的论文演进与分类体系",
+      "previousTopicCount": 12,
+      "nextTopicCount": 10,
+      "preservedTopicAssetCount": 1
+    }
+  ]
+}

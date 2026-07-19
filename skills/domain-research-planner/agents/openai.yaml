@@ -1,0 +1,4 @@
+interface:
+  display_name: "领域研究规划器"
+  short_description: "把研究领域转化为检索计划、Topic Map 与可执行任务"
+  default_prompt: "Use $domain-research-planner to analyze my research goal and create an evidence-aware topic and task plan."

@@ -1,0 +1,230 @@
+{
+  "nodes": [
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "type": "paper",
+      "label": "Rethinking Memory Mechanisms of Foundation Agents in the Second Half: A Survey",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {
+        "arxivId": "2602.06052",
+        "year": null,
+        "venue": "",
+        "url": "https://arxiv.org/html/2602.06052v2"
+      },
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "method:foundation-agent-memory-taxonomy",
+      "type": "method",
+      "label": "foundation-agent-memory-taxonomy",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "concept:基础智能体",
+      "type": "concept",
+      "label": "基础智能体",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "concept:认知记忆模型",
+      "type": "concept",
+      "label": "认知记忆模型",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "concept:情景记忆",
+      "type": "concept",
+      "label": "情景记忆",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "concept:语义记忆",
+      "type": "concept",
+      "label": "语义记忆",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "concept:工作记忆",
+      "type": "concept",
+      "label": "工作记忆",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "concept:程序记忆",
+      "type": "concept",
+      "label": "程序记忆",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "concept:记忆检索与rag",
+      "type": "concept",
+      "label": "记忆检索与RAG",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "concept:记忆整合",
+      "type": "concept",
+      "label": "记忆整合",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "concept:多智能体系统",
+      "type": "concept",
+      "label": "多智能体系统",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "metadata": {},
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    }
+  ],
+  "edges": [
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--introduces--method:foundation-agent-memory-taxonomy",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "method:foundation-agent-memory-taxonomy",
+      "type": "introduces",
+      "confidence": 0.82,
+      "evidence": "已有论文卡片的方法名为 foundation-agent-memory-taxonomy。",
+      "sourceSection": "元信息",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--related_concept--concept:基础智能体",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "concept:基础智能体",
+      "type": "related_concept",
+      "confidence": 0.68,
+      "evidence": "已有论文笔记中出现概念链接 [[基础智能体]]。",
+      "sourceSection": "关联概念",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--related_concept--concept:认知记忆模型",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "concept:认知记忆模型",
+      "type": "related_concept",
+      "confidence": 0.68,
+      "evidence": "已有论文笔记中出现概念链接 [[认知记忆模型]]。",
+      "sourceSection": "关联概念",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--related_concept--concept:情景记忆",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "concept:情景记忆",
+      "type": "related_concept",
+      "confidence": 0.68,
+      "evidence": "已有论文笔记中出现概念链接 [[情景记忆]]。",
+      "sourceSection": "关联概念",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--related_concept--concept:语义记忆",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "concept:语义记忆",
+      "type": "related_concept",
+      "confidence": 0.68,
+      "evidence": "已有论文笔记中出现概念链接 [[语义记忆]]。",
+      "sourceSection": "关联概念",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--related_concept--concept:工作记忆",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "concept:工作记忆",
+      "type": "related_concept",
+      "confidence": 0.68,
+      "evidence": "已有论文笔记中出现概念链接 [[工作记忆]]。",
+      "sourceSection": "关联概念",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--related_concept--concept:程序记忆",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "concept:程序记忆",
+      "type": "related_concept",
+      "confidence": 0.68,
+      "evidence": "已有论文笔记中出现概念链接 [[程序记忆]]。",
+      "sourceSection": "关联概念",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--related_concept--concept:记忆检索与rag",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "concept:记忆检索与rag",
+      "type": "related_concept",
+      "confidence": 0.68,
+      "evidence": "已有论文笔记中出现概念链接 [[记忆检索与RAG]]。",
+      "sourceSection": "关联概念",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--related_concept--concept:记忆整合",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "concept:记忆整合",
+      "type": "related_concept",
+      "confidence": 0.68,
+      "evidence": "已有论文笔记中出现概念链接 [[记忆整合]]。",
+      "sourceSection": "关联概念",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    },
+    {
+      "id": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln--related_concept--concept:多智能体系统",
+      "source": "paper:tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "target": "concept:多智能体系统",
+      "type": "related_concept",
+      "confidence": 0.68,
+      "evidence": "已有论文笔记中出现概念链接 [[多智能体系统]]。",
+      "sourceSection": "关联概念",
+      "status": "candidate",
+      "createdBy": "deterministic-backfill",
+      "paperId": "tavily-https-arxiv-org-html-2602-06052v2-51wmln",
+      "updatedAtISO": "2026-07-03T06:34:37.350Z"
+    }
+  ],
+  "updatedAtISO": "2026-07-03T06:34:37.350Z"
+}

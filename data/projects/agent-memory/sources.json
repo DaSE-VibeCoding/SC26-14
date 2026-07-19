@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications",
+    "url": "https://arxiv.org/html/2312.06141v2",
+    "summary": "# Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications. It covers different memory types, like sensory, short-term, and long-term memory, linking psychological theories with AI applications. The study investigates advanced architectures such as Hopfield Networks, Neural Turing Machines, Correlation Matrix Memories, Memformer, and Neural Attention Memory, explaining how they work and where they excel. It dives into real-world uses of MANNs across Natural Language Processing, Computer Vision, Multimodal Learning, and Retrieval Models, showing how memory boosters enhance accuracy, efficiency, and reliability in AI tasks. Memory-augmented neural networks have emerged",
+    "score": 0.9125066,
+    "query": "Memory-Augmented Neural Networks survey 2023"
+  },
+  {
+    "title": "Compare long-term memory with Retrieval-Augmented Generation - Amazon Bedrock AgentCore",
+    "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory-ltm-rag.html",
+    "summary": "Long-term memory in Amazon Bedrock AgentCore Memory serves as persistent storage for session-specific context, enabling agents to maintain continuity and personalization across interactions. This memory type is ideal for tracking who the user is, what has happened in previous sessions, and maintaining state across multi-step workflows. Retrieval-Augmented Generation (RAG) complements long-term memory by providing access to authoritative, current information from large-scale repositories. One option for integrating RAG into your agent is to use an Amazon Bedrock Knowledge Base. The key distinction lies in their complementary roles: long-term memory handles personal context and session continu",
+    "score": 0.90289277,
+    "query": "RAG for agent memory long-term memory integration"
+  },
+  {
+    "title": "[2312.06141] Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications",
+    "url": "https://arxiv.org/abs/2312.06141",
+    "summary": "# Computer Science > Artificial Intelligence. # Title:Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications. | Subjects: | Artificial Intelligence (cs.AI) |. | Cite as: | arXiv:2312.06141 [cs.AI] |. |  | (or  arXiv:2312.06141v2 [cs.AI] for this version) |. |  |  Focus to learn more  arXiv-issued DOI via DataCite |. ## Submission history. ## Access Paper:. ### Current browse context:. ## BibTeX formatted citation. # Bibliographic and Citation Tools. # Code, Data and Media Associated with this Article. # Recommenders and Search Tools. # arXivLabs: experimental projects with community collaborators. arXivLabs is a framework that allows collaborators to develop and sh",
+    "score": 0.8286204,
+    "query": "Memory-Augmented Neural Networks survey 2023"
+  },
+  {
+    "title": "[PDF] Meta-Learning with Memory-Augmented Neural Networks",
+    "url": "https://www.cs.utexas.edu/~yukez/cs391r_fall2023/slides/pre_10-12_Amritha.pdf",
+    "summary": "Source: Fortune.com CS391R: Robot Learning (Fall 2023) 4 Motivation ● The proposed memory-augmented neural network demonstrates the ability to rapidly assimilate new data and make accurate predictions after only a few samples, potentially overcoming the challenges of one-shot learning. CS391R: Robot Learning (Fall 2023) 5 Problem Setting ● Objective: Develop memory-augmented neural networks for meta-learning, enabling rapid adaptation to new tasks. ● Test on never-seen classes Source: Meta-Learning with Memory-Augmented Neural Networks (Supplementary Material) CS391R: Robot Learning (Fall 2023) 17 Experimental Results ● Machine v.s. Human CS391R: Robot Learning (Fall 2023) 18 Class Represent",
+    "score": 0.81025416,
+    "query": "Memory-Augmented Neural Networks survey 2023"
+  },
+  {
+    "title": "Why AI Agents Need Long-Term Memory, Not Retrieval - XTrace",
+    "url": "https://xtrace.ai/blog/rag-vs-long-term-memory-ai-agents",
+    "summary": "# Beyond RAG: Why AI Agents Need Long-Term Memory, Not Retrieval. RAG is great for reading a library, but it can’t write an autobiography. **Definition | RAG (Retrieval-Augmented Generation):** A technique for connecting a language model to an external knowledge source so it can answer questions using information it wasn't trained on. **Definition | Agentic Memory**: A read-write system that tracks the evolving state of a user or workflow: preferences, decisions, corrections, and history. **Definition | Stateful Agent Architecture:** A system design where an AI agent maintains and updates what is currently true (such as preferences, tasks, and decisions) over time, rather than relying solely",
+    "score": 0.78413767,
+    "query": "RAG for agent memory long-term memory integration"
+  },
+  {
+    "title": "RAG Is Not Agent Memory | Letta",
+    "url": "https://www.letta.com/blog/rag-vs-agent-memory",
+    "summary": "# RAG Is Not Agent Memory. RAG Is Not Agent Memory artwork. RAG (“retrieval augmented generation”) is currently the go-to solution whenever we need to connect LLMs to external sources of information. RAG is even used as a form of memory for conversational agents, by retrieving old messages that are semantically similar to the most recent message. Although RAG provides a way to connect LLMs and agents to more data than what can fit into context, it doesn’t come without its limitations and risks. Even if you’re confident your LLM has the information users need in its weights, you may still want to connect it to external data to minimize the chances of hallucination. For example, if you want yo",
+    "score": 0.7732339,
+    "query": "RAG for agent memory long-term memory integration"
+  },
+  {
+    "title": "From Storage to Experience: A Survey on the Evolution of LLM ...",
+    "url": "https://www.preprints.org/manuscript/202601.0618",
+    "summary": "# From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms. To bridge this gap, this survey proposes a novel evolutionary framework for LLM agent memory mechanisms, formalizing the development process into three stages: Storage (trajectory preservation), Reflection (trajectory refinement), and Experience (trajectory abstraction). We first formally define these three stages before analyzing the three core drivers of this evolution: the necessity for long-range consistency, the challenges in dynamic environments, and the ultimate goal of continual learning. By mitigating this deficiency, memory mechanisms underpin the robust operation of LLM-based agents and pave th",
+    "score": 0.769306,
+    "query": "survey memory mechanisms in intelligent agents taxonomy"
+  },
+  {
+    "title": "Survey on Memory Mechanisms in LLM Agents | PDF | Memory | Evaluation",
+    "url": "https://www.scribd.com/document/870458498/2404-13501v1",
+    "summary": "# Survey on Memory Mechanisms in LLM Agents. ## Uploaded by. AI-enhanced title and description. This document presents a comprehensive survey on the memory mechanisms of large language model (LLM) based agents, highlighting their importance in enabling self-evolving capabilities for real-world problem-solving. It reviews existing memory designs, evaluates their effectiveness, and discusses various applications where memory plays a crucial role. Additionally, the paper identifies limitations in current research and suggests future directions for enhancing memory in LLM-based agents. ## Share this document. ## Footer menu. ## Support. ## Legal. ## Social. ## Get our free apps. Scribd - Downloa",
+    "score": 0.767429,
+    "query": "survey memory mechanisms in intelligent agents taxonomy"
+  },
+  {
+    "title": "What Is AI Agent Memory? | IBM",
+    "url": "https://www.ibm.com/think/topics/ai-agent-memory",
+    "summary": "*   [Welcome](https://www.ibm.com/think/ai-agents#605511093). *   [Overview](https://www.ibm.com/think/topics/ai-agents#7281535). *   [What is agentic AI?](https://www.ibm.com/think/topics/agentic-ai#2095054954). *   [Overview](https://www.ibm.com/think/topics/ai-agent-development#1083937704). *   [Building AI agents](https://www.ibm.com/think/topics/how-to-build-an-ai-agent#1083937709). *   [Overview](https://www.ibm.com/think/topics/ai-agent-types#72820454). *   [Overview](https://www.ibm.com/think/topics/components-of-ai-agents#498277090). *   [Communication](https://www.ibm.com/think/topics/ai-agent-communication#498277088). *   [Learning](https://www.ibm.com/think/topics/ai-agent-learni",
+    "score": 0.735737,
+    "query": "taxonomy classification of memory in AI agents"
+  },
+  {
+    "title": "Memory in LLM-based Multi-agent Systems: Mechanisms, Challenges, and Collective Intelligence",
+    "url": "https://www.techrxiv.org/doi/10.36227/techrxiv.176539617.79044553",
+    "summary": "To learn more, view the following link: Privacy Policy. We are currently preparing a transition to a new platform. They should not be regarded as conclusive, guide clinical practice/health-related behavior, or be reported in the media as established information. # Memory in LLM-based Multi-agent Systems: Mechanisms, Challenges, and Collective Intelligence. Authors: Shanglin Wu0009-0005-7550-2851shanglin.wu@emory.edu and Kai ShuAuthors Info & Affiliations. While LLM-based single-agent memory has been extensively studied, memory in LLM-based Multi-Agent Systems (LLM-MAS) lacks a systematic taxonomy and review. Our survey reveals that memory in LLM-MAS is not a trivial extension of single-agent",
+    "score": 0.7171114,
+    "query": "survey memory mechanisms in intelligent agents taxonomy"
+  },
+  {
+    "title": "AI Agent Memory 2026: Progress Benchmark Report ...",
+    "url": "https://mem0.ai/blog/state-of-ai-agent-memory-2026",
+    "summary": "Graph memory in AI agents was largely experimental in 2024. By 2026, the production pattern will have changed. The important shift is not “every",
+    "score": 0.7116118,
+    "query": "agent memory architecture recent advances 2024"
+  },
+  {
+    "title": "Making Sense of Memory in AI Agents – Leonie Monigatti",
+    "url": "https://www.leoniemonigatti.com/blog/memory-in-ai-agents.html",
+    "summary": "Study notes on agent memory management: How agents remember, recall, and (struggle to) forget information. I’ve been catching up on the topic of **memory management for AI agents** recently and was overwhelmed by the amount of new terminology and concepts. Memory in AI agents is the ability to remember and recall important information across multiple user interactions. Therefore, to enable an LLM agent to recall what was said earlier in this conversation or in a previous session, developers must provide it with access to past interactions from the current and past conversations. * **Out-of-context memory (Long-term memory)** refers to the information stored *in external storage*, such as a (",
+    "score": 0.65966886,
+    "query": "taxonomy classification of memory in AI agents"
+  },
+  {
+    "title": "The Four Types of Memory Every AI Agent Needs",
+    "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo",
+    "summary": "The Four Types of Memory Every AI Agent Needs\nIBM Technology\n1730000 subscribers\n2769 likes\n87563 views\n26 May 2026\nLearn more about AI Agents here → https://ibm.biz/~OSlmklt3a\n\nAI agents remember in more than one way. Martin Keen explains the four types of memory AI agents use, from context windows to learned experience. See how working, semantic, procedural, and episodic memory power real agentic systems.\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~RcPTLwx76\n\n#aiagents #aimemory #contextwindow #aiarchitecture\n97 comments\n",
+    "score": 0.64773196,
+    "query": "taxonomy classification of memory in AI agents"
+  },
+  {
+    "title": "A-MEM: Agentic Memory for LLM Agents",
+    "url": "https://arxiv.org/pdf/2502.12110",
+    "summary": "by W Xu · 2025 · Cited by 852 — Our system introduces an agentic memory architecture that enables autonomous and flexible memory management for LLM agents. For each new memory,",
+    "score": 0.5444871,
+    "query": "agent memory architecture recent advances 2024"
+  },
+  {
+    "title": "The Architecture of Memory: How AI Agents Remember ...",
+    "url": "https://medium.com/ai-simplified-in-plain-english/the-architecture-of-memory-how-ai-agents-remember-forget-and-learn-4cd040420927",
+    "summary": "The latest research as of March 2026 points to five directions that will define the next 18 months of memory system development: RL-driven",
+    "score": 0.3838728,
+    "query": "agent memory architecture recent advances 2024"
+  }
+]
